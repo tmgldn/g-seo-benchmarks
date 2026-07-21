@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="a">
+      <span class="z" data-y="0" style="left: 0%"></span>
+      <span class="z" data-y="1" style="left: 11.11111%"></span>
+      <span class="z" data-y="2" style="left: 22.22222%"></span>
+      <span class="z" data-y="3" style="left: 33.33333%"></span>
+      <span class="z" data-y="4" style="left: 44.44444%"></span>
+      <span class="z" data-y="5" style="left: 55.55555%"></span>
+      <span class="z" data-y="6" style="left: 66.66666%"></span>
+      <span class="z" data-y="7" style="left: 77.77777%"></span>
+      <span class="z" data-y="8" style="left: 88.88888%"></span>
+      <span class="z" data-y="9" style="left: 100%"></span>
+      <span class="x" style="left: 0%" data-t="9" data-tt="0.0"></span>
+      <span class="x" style="left: 11.11111%" data-t="0" data-tt="1.0"></span>
+      <span class="x" style="left: 22.22222%" data-t="3" data-tt="2.0"></span>
+      <span class="x" style="left: 33.33333%" data-t="2" data-tt="3.0"></span>
+      <span class="x" style="left: 44.44444%" data-t="8" data-tt="4.0"></span>
+      <span class="x" style="left: 55.55555%" data-t="4" data-tt="5.0"></span>
+      <span class="x" style="left: 66.66666%" data-t="7" data-tt="6.0"></span>
+      <span class="x" style="left: 77.77777%" data-t="6" data-tt="7.0"></span>
+      <span class="x" style="left: 88.88888%" data-t="1" data-tt="8.0"></span>
+      <span class="x" style="left: 100%" data-t="5" data-tt="9.0"></span>
+    </div>
+
+    <style>
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        padding: 100px;
+        font-family: Arial, sans-serif;
+      }
+      .a {
+        position: relative;
+        width: 100%;
+        border-bottom: 1px solid #ccc;
+      }
+      .x {
+        position: absolute;
+        bottom: -12px;
+        width: 25px;
+        height: 25px;
+        border-radius: 9999px;
+        border: 1px solid #000;
+        background: white;
+        transform: translate(-50%, 0);
+      }
+      .x::before {
+        content: attr(data-t);
+        position: absolute;
+        bottom: 100%;
+        left: 12px;
+        transform: translate(-50%, 22px);
+        text-align: center;
+      }
+      .x[data-t="0"] {
+        background: hsl(0deg, 40%, 80%);
+      }
+      .x[data-t="1"] {
+        background: hsl(36deg, 40%, 80%);
+      }
+      .x[data-t="2"] {
+        background: hsl(72deg, 40%, 80%);
+      }
+      .x[data-t="3"] {
+        background: hsl(108deg, 40%, 80%);
+      }
+      .x[data-t="4"] {
+        background: hsl(144deg, 40%, 80%);
+      }
+      .x[data-t="5"] {
+        background: hsl(180deg, 40%, 80%);
+      }
+      .x[data-t="6"] {
+        background: hsl(216deg, 40%, 80%);
+      }
+      .x[data-t="7"] {
+        background: hsl(252deg, 40%, 80%);
+      }
+      .x[data-t="8"] {
+        background: hsl(288deg, 40%, 80%);
+      }
+      .x[data-t="9"] {
+        background: hsl(324deg, 40%, 80%);
+      }
+      .x::after {
+        content: attr(data-tt);
+        position: absolute;
+        bottom: 100%;
+        left: 12px;
+        transform: translate(-50%, -4px);
+        text-align: center;
+        font-size: 0.6em;
+      }
+      .z {
+        position: absolute;
+        top: 100%;
+        height: 10px;
+        border-left: 1px solid #ccc;
+      }
+      .z::after {
+        content: attr(data-y);
+        position: absolute;
+        top: 0;
+        left: 0;
+        transform: translate(-50%, 12px);
+        color: #999;
+      }
+    </style>
+  </body>
+</html>

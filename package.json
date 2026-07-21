@@ -1,0 +1,17 @@
+{
+  "name": "build-dataset",
+  "devDependencies": {
+    "@types/bun": "^1.3.14"
+  },
+  "peerDependencies": {
+    "typescript": "^7.0.2"
+  },
+  "private": true,
+  "dependencies": {
+    "@quentinroy/latin-square": "^1.1.1",
+    "openai": "^6.46.0"
+  },
+  "prettier": {
+    "printWidth": 100
+  }
+}
