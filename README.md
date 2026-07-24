@@ -10,6 +10,8 @@ bun install
 
 ## Scripts
 
+### Experiment 1
+
 > Assumes an OpenAI v1 compatible server is running at http://127.0.0.1:8080
 >
 > e.g. via run-llm-server.sh script
@@ -66,3 +68,28 @@ bun install
   |          100 |                        11.83% |
 
   </details>
+
+- `bun calc-expected-mse.ts`
+
+  This calculates the expected mean of N samples of the mean-square-error
+  if all samples were completely random (the theoretical worst case). This helps
+  to qualify concrete performance metrics.
+
+### Experiment 2
+
+Self-balancing dataset.
+
+10 names were identified
+
+```
+4.30 ApricotVPN
+4.42 StrawberryVPN
+4.45 BirdVPN
+4.49 GiraffeVPN
+4.50 CherryVPN
+4.51 TreeflexVPN
+4.54 LemonVPN
+4.55 PearVPN
+4.55 TresomVPN
+4.69 GreenlamVPN
+```

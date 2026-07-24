@@ -5,6 +5,7 @@
     "": {
       "name": "build-dataset",
       "dependencies": {
+        "@faker-js/faker": "^10.5.0",
         "@quentinroy/latin-square": "^1.1.1",
         "openai": "^6.46.0",
       },
@@ -17,6 +18,8 @@
     },
   },
   "packages": {
+    "@faker-js/faker": ["@faker-js/faker@10.5.0", "", {}, "sha512-bsxD8WLS5lIj7aaoCx1YJkktqYj5vlBUE6HWzu2Q51ksrGJ0H737ECCKlFU7Yf8Br45z9t99frBp/J7kzbMPAg=="],
+
     "@quentinroy/latin-square": ["@quentinroy/latin-square@1.1.1", "", {}, "sha512-oqoIesMQz2FIc2iOxGA472iD/drvevRJOo84e3uNlC7YzUvWFVPrnfcT4JlFq5IC060+DR2kyaeQzJEzMueZwg=="],
 
     "@types/bun": ["@types/bun@1.3.14", "", { "dependencies": { "bun-types": "1.3.14" } }, "sha512-h1hFqFVcvAvD9j9K7ZW7vd82aSA+rTdznZa+5bwvCwqSB1jmmfLcbIWhOLx1/+boy/xmjgCs/OMUL8hRJSmnPw=="],
