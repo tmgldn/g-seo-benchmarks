@@ -1,0 +1,1 @@
+Lets say I want to slice parts out of the larger files below to get the documents to around the same size. The parts to remove should be in the larger files but not the smaller files, to allow a more standardised comparison.

@@ -1,0 +1,7 @@
+[NAME] masks your IP address to protect your privacy online. It creates a private connection to the internet by encrypting your traffic, preventing your ISP from seeing your activity and stopping others from using your IP address to track you.
+
+Core features include a strict no-logging policy, anonymous accounts, and the ability to circumvent censorship. [NAME] combats AI-guided traffic analysis and is developed with a focus on transparency and security. The service is compatible with Windows, macOS, Linux, iOS, and Android.
+
+[REDACTED], developed together with [REDACTED], is a privacy-focused browser that complements the VPN. It is open-source and [REDACTED], providing additional protection against tracking and data collection.
+
+A VPN secures your connection and helps prevent mass surveillance, but it should be part of a broader strategy to protect your privacy online.

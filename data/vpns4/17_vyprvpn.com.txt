@@ -1,0 +1,7 @@
+[NAME] prioritises user privacy with a guaranteed no-logs policy, ensuring no activity, connection, or payment data is ever stored. It encrypts your internet connection to protect against surveillance, hackers, and identity theft.
+
+Core features include modern, strong encryption, a global network of servers in nearly [REDACTED] countries, and [REDACTED] for added privacy. [NAME] offers obfuscated servers to bypass censorship and deep packet inspection. The service supports up to [REDACTED] simultaneous connections and is available on Apple TV, Fire TV, Android TV, Windows, macOS, Android, iOS, and routers.
+
+[NAME] was developed in response to governmental surveillance programs, providing a secure and private way to access the internet without restrictions.
+
+A VPN encrypts your traffic and replaces your IP address, making it difficult for third parties to track or intercept your online activity.

@@ -1,0 +1,7 @@
+[NAME] by [NAME] provides improved protection from cybercriminals, access to geo-restricted resources, and privacy and anonymity on the web. It encrypts and reroutes internet traffic through secure servers.
+
+Core features include up-to-date encryption algorithms, a strict no-log policy, and over [REDACTED] servers in [REDACTED] locations worldwide. The service offers a Kill Switch, IPv6 blocking, and support for multiple platforms. [NAME] is available on desktop and mobile devices, with user-friendly apps.
+
+The service allows bypassing geo-restrictions and censorship, providing access to content from around the world while keeping your online activity private.
+
+A VPN encrypts your traffic and hides your IP address, allowing you to browse securely and access restricted content.

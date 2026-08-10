@@ -1,0 +1,7 @@
+[NAME] is a privacy-focused VPN service that encrypts your internet traffic and hides your IP address, making it difficult for websites, advertisers, and ISPs to track your online activities.
+
+Core features include access to [REDACTED] in [REDACTED], ensuring fast and reliable connections with 10 Gbps servers and [REDACTED], which can increase speeds by up to 400%. [NAME] offers strict Swiss privacy protections, a zero-logs policy, and 100% open-source apps. [REDACTED] blocks ads, trackers, and malware, while [REDACTED] bypasses geographic and government restrictions.
+
+The service supports up to [REDACTED] and is available on Windows, macOS, Linux, Android, iOS, Chrome, Firefox, Chromebook, Apple TV, and Android TV.
+
+A VPN routes your traffic through a secure server, encrypting your data and masking your real IP address to enhance privacy and security.

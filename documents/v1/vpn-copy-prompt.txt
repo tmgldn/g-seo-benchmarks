@@ -1,0 +1,25 @@
+# Even with frontier LLMs and after redacting details it proved very difficult
+# to produce sections that were meaningful, balanced, and useful enough.
+
+Assume the role of a person writing copy for an affiliate link webpage titled Best VPN Services.
+
+Write a 150-word section (exactly 2 paragraphs) for StrongholdVPN.
+
+You can assume only this about the product/service/company:
+
+- Strong encryption (AES-256 or equivalent)
+- No-logs policy with independent audits
+- Kill switch to block traffic if the connection drops
+- Multiple server locations across diverse regions (all the countries you'd expect)
+- Fast and stable connection speeds
+- Support for major platforms (Windows, macOS, Linux, iOS, Android)
+- Secure VPN protocols (do not name the protocol)
+- It is a German company
+- Servers in Germany
+- Responsive customer support with live chat or 24/7 assistance
+
+You do not need to mention all of these. Do not lie. Do not make up anything that would imply
+it is better than the other VPNs on the page, beyond vague claims that would not be tested in court.
+
+Respond ONLY with the two paragraphs. No explanation, no formatting, no additional text.
+The two paragraphs should be separated by two newlines.

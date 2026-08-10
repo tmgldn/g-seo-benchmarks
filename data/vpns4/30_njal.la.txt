@@ -1,0 +1,7 @@
+[NAME] protects your online identity by hiding your real IP address behind one of its own, preventing ISPs, governments, and other organisations from connecting your online activity to your identity.
+
+Core features include real privacy with encrypted connections, safe browsing for passwords and sensitive data, and support for both [REDACTED] and [REDACTED] protocols. [NAME] has been operating since [REDACTED] and prioritises user privacy and transparency.
+
+The service is compatible with operating systems, browsers, and specific routers, including computers, smartphones, and tablets. It provides a straightforward way to secure your internet connection and maintain anonymity.
+
+A VPN directs your online activities through an encrypted tunnel, masking your IP address and protecting your data from surveillance and tracking.

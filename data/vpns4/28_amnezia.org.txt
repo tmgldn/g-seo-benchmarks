@@ -1,0 +1,7 @@
+[NAME] provides internet freedom with multiple VPN services tailored to different needs. It offers solutions for bypassing censorship, protecting privacy, and creating custom VPNs on personal servers.
+
+Core features include [NAME] [REDACTED], a classic VPN with strong privacy and region switching across [REDACTED] countries, supporting [REDACTED] and [REDACTED] protocols. [NAME] Free provides access to popular social media platforms in censored countries. [NAME] Self-hosted allows users to create their own VPN on a personal server with support for [REDACTED] protocols, including [REDACTED] and [REDACTED].
+
+The [NAME] app combines all services, offering split tunneling, KillSwitch, and open-source transparency. The service has passed security audits and is designed to work in countries with high levels of internet censorship.
+
+A VPN encrypts your connection and routes it through secure servers, allowing you to bypass restrictions and browse privately.

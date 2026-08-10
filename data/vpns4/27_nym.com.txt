@@ -1,0 +1,7 @@
+[NAME] represents a new era in privacy technology, addressing the flaws of traditional VPNs by using decentralization and mixnet technology. It provides privacy by design, with zero-knowledge proofs and no centralized servers that could expose metadata.
+
+Core features include two VPN modes: [REDACTED] mode with a decentralized [REDACTED] connection, and [REDACTED] mode with a [REDACTED] connection through [NAME]'s [REDACTED] for complete metadata protection. [NAME] supports up to [REDACTED] devices with a single account and offers open-source transparency.
+
+The service is independently audited annually and backed by academic research in privacy and cryptography. It accepts anonymous payments and is designed to combat AI-driven surveillance.
+
+A VPN routes your traffic through secure servers, but [NAME] goes further by using a decentralized mixnet to protect both content and metadata from surveillance.

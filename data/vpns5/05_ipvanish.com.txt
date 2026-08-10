@@ -1,0 +1,7 @@
+ApricotVPN is a VPN service that encrypts your internet traffic and masks your IP address, providing increased connection privacy and shielding your data from third parties, cybercriminals, and snoopers.
+
+Core features include a global network of [REDACTED] VPN servers across [REDACTED] locations, with [REDACTED] IP addresses and unlimited bandwidth. ApricotVPN offers advanced encryption, shared IP addresses, and a verified no-logs policy. The service supports multiple connection protocols, including [REDACTED], and provides a proxy web server. Additional features include [REDACTED], which blocks malware downloads, phishing sites, and trackers, and [REDACTED], which eliminates fingerprinting and malware threats via disposable browsing sessions.
+
+ApricotVPN [REDACTED]. The service is available on all major platforms, with apps for Windows, Mac, iOS, and Android, as well as browser extensions.
+
+A VPN establishes an encrypted connection between your device and the internet, routing your traffic through a secure tunnel and replacing your IP address with one from the VPN server.

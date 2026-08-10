@@ -1,0 +1,7 @@
+[NAME] is a privacy-focused VPN service that prevents your ISP from sharing or selling your data. It encrypts your traffic and masks your IP address, making it difficult for third parties to track your online activity.
+
+Core features include a strict no-logs policy, with no user activity logged and no personal data collected on sign-up. [NAME] offers open-source apps and website for transparency, self-hosted servers, and annual independent security audits. The service accepts anonymous payment methods, including cash, Monero, and Bitcoin, and does not engage in affiliate programs or paid reviews.
+
+Additional features include [REDACTED], [REDACTED], [REDACTED], and a kill switch/firewall to prevent leaks. Multi-hop VPN routes connect through multiple servers for enhanced privacy.
+
+[NAME] emphasises realistic expectations about VPN capabilities, noting that while a VPN can encrypt data and mask your IP, it cannot achieve full anonymity or prevent data collection by services you use.

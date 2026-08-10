@@ -1,0 +1,1957 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <link
+      rel="preload"
+      href="/static/fonts/Ubuntu-Regular.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin="anonymous"
+    />
+    <link rel="apple-touch-icon" sizes="180x180" href="/static/favicons/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/static/favicons/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/static/favicons/favicon-16x16.png" />
+    <link rel="manifest" href="/static/favicons/site.webmanifest" />
+    <link rel="mask-icon" href="/static/favicons/safari-pinned-tab.svg" color="#5bbad5" />
+    <meta name="msapplication-TileColor" content="#603cba" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Simple & Secure VPN - 1VPN" />
+    <meta
+      name="keywords"
+      content="VPN, Free VPN, Private VPN, Secure VPN, Browser Extension, VPN Extension, Chrome VPN, Firefox VPN, Edge VPN, Proxy, One VPN, OneVPN"
+    />
+    <meta property="og:site_name" content="1VPN" />
+    <meta property="og:title" content="Simple & Secure VPN - 1VPN" />
+    <meta property="og:url" content="https://1vpn.org" />
+    <meta property="og:description" content="Simple & Secure VPN - 1VPN" />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/static/img/meta_image.png" />
+    <meta name="twitter:image" content="https://1vpn.org/static/img/meta_image.png" />
+    <title>Simple & Secure VPN - 1VPN</title>
+
+    <link rel="stylesheet" href="/static/css/dist/styles.css" />
+  </head>
+  <body class="flex flex-col">
+    <div class="flex flex-col min-h-screen">
+      <header
+        class="static md:fixed flex w-full h-auto md:h-[60px] py-5 md:py-0 px-6 md:px-10 justify-center items-center border-b border-borderGrey top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-sm"
+      >
+        <div class="relative flex flex-wrap justify-between items-center w-full max-w-[1024px]">
+          <a href="/" class="logoLink">
+            <img src="/static/img/logo.svg" alt="1VPN logo" class="h-7" height="28" width="auto" />
+          </a>
+          <input type="checkbox" id="menuToggle" class="hidden" />
+          <label
+            for="menuToggle"
+            class="block md:hidden focus:outline-none pl-3 cursor-pointer"
+            id="menuBtn"
+          >
+            <img
+              src="/static/img/menu.svg"
+              alt="1VPN logo"
+              class="h-6 w-6"
+              height="24px"
+              width="24px"
+            />
+          </label>
+          <div
+            class="navLinks flex flex-col md:flex-row md:items-center w-full md:flex-1 md:justify-end"
+          >
+            <div
+              class="flex flex-col md:flex-row gap-0 md:gap-7 font-light whitespace-nowrap mt-5 md:mt-0 md:absolute md:left-1/2 md:-translate-x-1/2"
+            >
+              <a href="/#features" class="link headerLink border-t border-borderGrey md:border-t-0"
+                >Features</a
+              >
+              <a href="/#use-cases" class="link headerLink">Use Cases</a>
+              <a href="/#plans" class="link headerLink">Plans</a>
+              <a href="/#faq" class="link headerLink">FAQ</a>
+              <a href="/#downloads" class="link headerLink">Downloads</a>
+            </div>
+            <div class="flex gap-4 w-full md:w-auto mt-5 md:mt-0">
+              <a
+                href="/login/"
+                class="outlineButton flex items-center w-full md:w-auto font-normal rounded-md md:border-0 md:bg-transparent md:text-current h-10 md:h-8 md:rounded-md gap-1.5 px-3.5"
+                >Login</a
+              >
+              <a
+                href="https://addons.mozilla.org/en-US/firefox/addon/1vpn/"
+                target="_blank"
+                class="solidButton flex items-center w-full md:w-auto bg-blue hover:bg-darkBlue text-white font-normal h-10 md:h-8 rounded-md gap-1.5 px-3.5"
+                >Download</a
+              >
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <div class="flex justify-center pt-0 md:pt-[60px]">
+        <div class="flex flex-col w-full">
+          <div id="hero" class="w-full px-6 md:px-10">
+            <div
+              class="flex flex-col lg:flex-row justify-between items-center gap-8 md:gap-16 py-12 md:py-20 max-w-[1024px] mx-auto w-full"
+            >
+              <div class="flex flex-col items-center lg:items-start text-center lg:text-start">
+                <h1
+                  class="text-[clamp(18px,9vw,52.5px)] font-normal leading-tight mb-5 whitespace-nowrap overflow-hidden truncate"
+                >
+                  Simple &amp; <span class="text-blue">Secure</span> VPN
+                </h1>
+                <p
+                  class="font-light text-base md:text-lg text-grey mb-6 leading-normal max-w-xl text-balance"
+                >
+                  Unlimited data, secure encryption, fast speeds, easy to use, and no logs kept. Get
+                  started for free with no registration required.
+                </p>
+                <div
+                  class="flex flex-col lg:flex-row lg:gap-6 gap-3 w-full items-center lg:items-start"
+                >
+                  <a
+                    href="https://addons.mozilla.org/en-US/firefox/addon/1vpn/"
+                    target="_blank"
+                    class="solidButton w-full lg:w-40 h-12 md:text-base text-center lg:text-start"
+                    >Download</a
+                  >
+                  <a
+                    href="/#plans"
+                    class="outlineButton w-full lg:w-40 h-12 md:text-base text-center lg:text-start"
+                    >View Plans</a
+                  >
+                </div>
+              </div>
+              <img
+                src="/static/img/hero-image.webp"
+                alt="1VPN Screenshots"
+                class="w-64 sm:w-72 md:w-[22rem] mt-6 lg:mt-0"
+                width="1330"
+                height="1839"
+                fetchpriority="high"
+              />
+            </div>
+          </div>
+
+          <div id="use-cases" class="bg-bgGrey w-full px-6 md:px-10">
+            <div class="flex flex-col items-center w-full max-w-[1024px] mx-auto py-20">
+              <div class="text-3xl font-normal text-center mb-3.5">Why Use 1VPN?</div>
+              <h2 class="text-lg text-grey text-center font-light max-w-2xl mb-14">
+                Unlock the full potential of the internet.
+              </h2>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-8 w-full">
+                <div class="bg-white rounded-xl border border-borderGrey p-7 box-border min-w-0">
+                  <div class="flex flex-col md:flex-row items-center md:items-start gap-6 min-w-0">
+                    <div class="flex-shrink-0 min-w-0">
+                      <div
+                        class="w-[70px] h-[70px] rounded-2xl flex items-center justify-center bg-gradient-to-br from-blue/20 to-blue/5"
+                      >
+                        <img
+                          src="/static/img/router.svg"
+                          alt="Bypass Internet Censorship icon"
+                          class="object-contain w-[35px] h-[35px]"
+                          width="35"
+                          height="35"
+                          loading="lazy"
+                        />
+                      </div>
+                    </div>
+                    <div class="text-center md:text-start min-w-0">
+                      <h3 class="font-normal text-lg mb-2.5">Bypass Internet Censorship</h3>
+                      <div class="text-grey font-light text-base">
+                        Access blocked websites and apps on restricted networks or in censored
+                        regions.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="bg-white rounded-xl border border-borderGrey p-7 box-border min-w-0">
+                  <div class="flex flex-col md:flex-row items-center md:items-start gap-6 min-w-0">
+                    <div class="flex-shrink-0 min-w-0">
+                      <div
+                        class="w-[70px] h-[70px] rounded-2xl flex items-center justify-center bg-gradient-to-br from-blue/20 to-blue/5"
+                      >
+                        <img
+                          src="/static/img/private.svg"
+                          alt="Private Browsing icon"
+                          class="object-contain w-[35px] h-[35px]"
+                          width="35"
+                          height="35"
+                          loading="lazy"
+                        />
+                      </div>
+                    </div>
+                    <div class="text-center md:text-start min-w-0">
+                      <h3 class="font-normal text-lg mb-2.5">Private Browsing</h3>
+                      <div class="text-grey font-light text-base">
+                        Keep your online activity hidden from ISPs and network administrators.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="bg-white rounded-xl border border-borderGrey p-7 box-border min-w-0">
+                  <div class="flex flex-col md:flex-row items-center md:items-start gap-6 min-w-0">
+                    <div class="flex-shrink-0 min-w-0">
+                      <div
+                        class="w-[70px] h-[70px] rounded-2xl flex items-center justify-center bg-gradient-to-br from-blue/20 to-blue/5"
+                      >
+                        <img
+                          src="/static/img/shield.svg"
+                          alt="Protect Your IP Address icon"
+                          class="object-contain w-[35px] h-[35px]"
+                          width="35"
+                          height="35"
+                          loading="lazy"
+                        />
+                      </div>
+                    </div>
+                    <div class="text-center md:text-start min-w-0">
+                      <h3 class="font-normal text-lg mb-2.5">Protect Your IP Address</h3>
+                      <div class="text-grey font-light text-base">
+                        Prevent tracking by hiding your IP from websites and advertisers.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="bg-white rounded-xl border border-borderGrey p-7 box-border min-w-0">
+                  <div class="flex flex-col md:flex-row items-center md:items-start gap-6 min-w-0">
+                    <div class="flex-shrink-0 min-w-0">
+                      <div
+                        class="w-[70px] h-[70px] rounded-2xl flex items-center justify-center bg-gradient-to-br from-blue/20 to-blue/5"
+                      >
+                        <img
+                          src="/static/img/earth.svg"
+                          alt="Unblock Region-Locked Content icon"
+                          class="object-contain w-[35px] h-[35px]"
+                          width="35"
+                          height="35"
+                          loading="lazy"
+                        />
+                      </div>
+                    </div>
+                    <div class="text-center md:text-start min-w-0">
+                      <h3 class="font-normal text-lg mb-2.5">Unblock Region-Locked Content</h3>
+                      <div class="text-grey font-light text-base">
+                        Unlock websites and services not available in your country.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div id="features" class="bg-white w-full px-6 md:px-10">
+            <div class="flex flex-col items-center w-full max-w-[1024px] mx-auto py-20">
+              <h2 class="text-3xl font-normal text-center mb-3.5">Why Choose 1VPN?</h2>
+              <div class="text-lg text-grey text-center font-light max-w-2xl mb-14">
+                Browse the web with unlimited data, secure encryption, & much more.
+              </div>
+              <div
+                class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 w-full"
+              >
+                <div
+                  class="bg-white rounded-xl border border-borderGrey p-6 flex flex-row items-start md:flex-col md:items-start w-full box-border min-w-0"
+                >
+                  <div
+                    class="w-14 h-14 rounded-2xl me-4 mb-0 md:mb-3 md:me-0 flex items-center justify-center"
+                    style="background-color: #dcfce7"
+                  >
+                    <img
+                      src="/static/img/gift.svg"
+                      alt="Free Tier icon"
+                      class="object-contain w-7 h-7"
+                      width="28"
+                      height="28"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div class="flex-1 min-w-0">
+                    <h3 class="font-normal text-lg mb-2">Free Tier</h3>
+                    <div class="text-grey font-light">
+                      Enjoy free, unlimited secure access right away. No registration required.
+                    </div>
+                  </div>
+                </div>
+
+                <div
+                  class="bg-white rounded-xl border border-borderGrey p-6 flex flex-row items-start md:flex-col md:items-start w-full box-border min-w-0"
+                >
+                  <div
+                    class="w-14 h-14 rounded-2xl me-4 mb-0 md:mb-3 md:me-0 flex items-center justify-center"
+                    style="background-color: #dbeafe"
+                  >
+                    <img
+                      src="/static/img/lock.svg"
+                      alt="Secure Encryption icon"
+                      class="object-contain w-7 h-7"
+                      width="28"
+                      height="28"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div class="flex-1 min-w-0">
+                    <h3 class="font-normal text-lg mb-2">Secure Encryption</h3>
+                    <div class="text-grey font-light">
+                      All data is secured with modern, industry-standard encryption.
+                    </div>
+                  </div>
+                </div>
+
+                <div
+                  class="bg-white rounded-xl border border-borderGrey p-6 flex flex-row items-start md:flex-col md:items-start w-full box-border min-w-0"
+                >
+                  <div
+                    class="w-14 h-14 rounded-2xl me-4 mb-0 md:mb-3 md:me-0 flex items-center justify-center"
+                    style="background-color: #f3e8ff"
+                  >
+                    <img
+                      src="/static/img/infinity.svg"
+                      alt="Unlimited Data icon"
+                      class="object-contain w-7 h-7"
+                      width="28"
+                      height="28"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div class="flex-1 min-w-0">
+                    <h3 class="font-normal text-lg mb-2">Unlimited Data</h3>
+                    <div class="text-grey font-light">
+                      No data limits on streaming, downloading, or browsing.
+                    </div>
+                  </div>
+                </div>
+
+                <div
+                  class="bg-white rounded-xl border border-borderGrey p-6 flex flex-row items-start md:flex-col md:items-start w-full box-border min-w-0"
+                >
+                  <div
+                    class="w-14 h-14 rounded-2xl me-4 mb-0 md:mb-3 md:me-0 flex items-center justify-center"
+                    style="background-color: #ffe2e2"
+                  >
+                    <img
+                      src="/static/img/eye.svg"
+                      alt="No-Logs Policy icon"
+                      class="object-contain w-7 h-7"
+                      width="28"
+                      height="28"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div class="flex-1 min-w-0">
+                    <h3 class="font-normal text-lg mb-2">No-Logs Policy</h3>
+                    <div class="text-grey font-light">
+                      Your browsing history, IP address, and personal data are never stored.
+                    </div>
+                  </div>
+                </div>
+
+                <div
+                  class="bg-white rounded-xl border border-borderGrey p-6 flex flex-row items-start md:flex-col md:items-start w-full box-border min-w-0"
+                >
+                  <div
+                    class="w-14 h-14 rounded-2xl me-4 mb-0 md:mb-3 md:me-0 flex items-center justify-center"
+                    style="background-color: #fef9c2"
+                  >
+                    <img
+                      src="/static/img/zap.svg"
+                      alt="Fast Speeds icon"
+                      class="object-contain w-7 h-7"
+                      width="28"
+                      height="28"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div class="flex-1 min-w-0">
+                    <h3 class="font-normal text-lg mb-2">Fast Speeds</h3>
+                    <div class="text-grey font-light">
+                      Consistent and fast internet speeds, regardless of location.
+                    </div>
+                  </div>
+                </div>
+
+                <div
+                  class="bg-white rounded-xl border border-borderGrey p-6 flex flex-row items-start md:flex-col md:items-start w-full box-border min-w-0"
+                >
+                  <div
+                    class="w-14 h-14 rounded-2xl me-4 mb-0 md:mb-3 md:me-0 flex items-center justify-center"
+                    style="background-color: #fce7f3"
+                  >
+                    <img
+                      src="/static/img/click.svg"
+                      alt="Easy to Use icon"
+                      class="object-contain w-7 h-7"
+                      width="28"
+                      height="28"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div class="flex-1 min-w-0">
+                    <h3 class="font-normal text-lg mb-2">Easy to Use</h3>
+                    <div class="text-grey font-light">
+                      Simple, clean design that's easy for anyone to use.
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div id="ratings" class="bg-bgGrey w-full px-6 md:px-10">
+            <div class="flex flex-col items-center w-full max-w-[1024px] mx-auto py-20">
+              <h2 class="text-3xl font-normal text-center mb-3.5">
+                Trusted by Over 3 Million Users
+              </h2>
+              <div class="text-lg text-grey text-center font-light max-w-2xl mb-14">
+                See our ratings and reviews across major platforms and app stores.
+              </div>
+              <div class="flex flex-wrap justify-center gap-8 w-full">
+                <a
+                  href="https://chromewebstore.google.com/detail/akcocjjpkmlniicdeemdceeajlmoabhg"
+                  target="_blank"
+                  class="flex-none bg-white rounded-xl border border-borderGrey py-3.5 px-6 flex items-center gap-4 hover:border-blue/70 default-transition box-border min-w-0"
+                >
+                  <div class="flex items-center w-full min-w-0">
+                    <div class="flex items-center flex-none pe-4 min-w-0">
+                      <div
+                        class="w-[28px] h-[28px] flex items-center justify-center overflow-hidden"
+                      >
+                        <img
+                          src="/static/img/chrome.svg"
+                          alt="Chrome icon"
+                          class="object-cover w-full h-full"
+                          width="28"
+                          height="28"
+                          loading="lazy"
+                        />
+                      </div>
+                    </div>
+                    <div class="flex items-center gap-1 me-3">
+                      <img
+                        src="/static/img/star.svg"
+                        alt="star"
+                        class="w-4 h-4"
+                        width="16"
+                        height="16"
+                        loading="lazy"
+                      />
+                      <img
+                        src="/static/img/star.svg"
+                        alt="star"
+                        class="w-4 h-4"
+                        width="16"
+                        height="16"
+                        loading="lazy"
+                      />
+                      <img
+                        src="/static/img/star.svg"
+                        alt="star"
+                        class="w-4 h-4"
+                        width="16"
+                        height="16"
+                        loading="lazy"
+                      />
+                      <img
+                        src="/static/img/star.svg"
+                        alt="star"
+                        class="w-4 h-4"
+                        width="16"
+                        height="16"
+                        loading="lazy"
+                      />
+                      <img
+                        src="/static/img/star.svg"
+                        alt="star"
+                        class="w-4 h-4"
+                        width="16"
+                        height="16"
+                        loading="lazy"
+                      />
+                    </div>
+                    <div class="text-base font-normal">4.7</div>
+                  </div>
+                </a>
+
+                <a
+                  href="https://microsoftedge.microsoft.com/addons/detail/dalhgafbhpdolibignjckpmiejgfddjp"
+                  target="_blank"
+                  class="flex-none bg-white rounded-xl border border-borderGrey py-3.5 px-6 flex items-center gap-4 hover:border-blue/70 default-transition box-border min-w-0"
+                >
+                  <div class="flex items-center w-full min-w-0">
+                    <div class="flex items-center flex-none pe-4 min-w-0">
+                      <div
+                        class="w-[28px] h-[28px] flex items-center justify-center overflow-hidden"
+                      >
+                        <img
+                          src="/static/img/edge.svg"
+                          alt="Edge icon"
+                          class="object-cover w-full h-full"
+                          width="28"
+                          height="28"
+                          loading="lazy"
+                        />
+                      </div>
+                    </div>
+                    <div class="flex items-center gap-1 me-3">
+                      <img
+                        src="/static/img/star.svg"
+                        alt="star"
+                        class="w-4 h-4"
+                        width="16"
+                        height="16"
+                        loading="lazy"
+                      />
+                      <img
+                        src="/static/img/star.svg"
+                        alt="star"
+                        class="w-4 h-4"
+                        width="16"
+                        height="16"
+                        loading="lazy"
+                      />
+                      <img
+                        src="/static/img/star.svg"
+                        alt="star"
+                        class="w-4 h-4"
+                        width="16"
+                        height="16"
+                        loading="lazy"
+                      />
+                      <img
+                        src="/static/img/star.svg"
+                        alt="star"
+                        class="w-4 h-4"
+                        width="16"
+                        height="16"
+                        loading="lazy"
+                      />
+                      <img
+                        src="/static/img/star.svg"
+                        alt="star"
+                        class="w-4 h-4"
+                        width="16"
+                        height="16"
+                        loading="lazy"
+                      />
+                    </div>
+                    <div class="text-base font-normal">4.6</div>
+                  </div>
+                </a>
+
+                <a
+                  href="https://addons.mozilla.org/en-US/firefox/addon/1vpn/"
+                  target="_blank"
+                  class="flex-none bg-white rounded-xl border border-borderGrey py-3.5 px-6 flex items-center gap-4 hover:border-blue/70 default-transition box-border min-w-0"
+                >
+                  <div class="flex items-center w-full min-w-0">
+                    <div class="flex items-center flex-none pe-4 min-w-0">
+                      <div
+                        class="w-[28px] h-[28px] flex items-center justify-center overflow-hidden"
+                      >
+                        <img
+                          src="/static/img/firefox.svg"
+                          alt="Firefox icon"
+                          class="object-cover w-full h-full"
+                          width="28"
+                          height="28"
+                          loading="lazy"
+                        />
+                      </div>
+                    </div>
+                    <div class="flex items-center gap-1 me-3">
+                      <img
+                        src="/static/img/star.svg"
+                        alt="star"
+                        class="w-4 h-4"
+                        width="16"
+                        height="16"
+                        loading="lazy"
+                      />
+                      <img
+                        src="/static/img/star.svg"
+                        alt="star"
+                        class="w-4 h-4"
+                        width="16"
+                        height="16"
+                        loading="lazy"
+                      />
+                      <img
+                        src="/static/img/star.svg"
+                        alt="star"
+                        class="w-4 h-4"
+                        width="16"
+                        height="16"
+                        loading="lazy"
+                      />
+                      <img
+                        src="/static/img/star.svg"
+                        alt="star"
+                        class="w-4 h-4"
+                        width="16"
+                        height="16"
+                        loading="lazy"
+                      />
+                      <img
+                        src="/static/img/star.svg"
+                        alt="star"
+                        class="w-4 h-4"
+                        width="16"
+                        height="16"
+                        loading="lazy"
+                      />
+                    </div>
+                    <div class="text-base font-normal">4.4</div>
+                  </div>
+                </a>
+
+                <a
+                  href="https://play.google.com/store/apps/details?id=com.one.vpnapp"
+                  target="_blank"
+                  class="flex-none bg-white rounded-xl border border-borderGrey py-3.5 px-6 flex items-center gap-4 hover:border-blue/70 default-transition box-border min-w-0"
+                >
+                  <div class="flex items-center w-full min-w-0">
+                    <div class="flex items-center flex-none pe-4 min-w-0">
+                      <div
+                        class="w-[28px] h-[28px] flex items-center justify-center overflow-hidden"
+                      >
+                        <img
+                          src="/static/img/google-play.svg"
+                          alt="Android icon"
+                          class="object-cover w-full h-full"
+                          width="28"
+                          height="28"
+                          loading="lazy"
+                        />
+                      </div>
+                    </div>
+                    <div class="flex items-center gap-1 me-3">
+                      <img
+                        src="/static/img/star.svg"
+                        alt="star"
+                        class="w-4 h-4"
+                        width="16"
+                        height="16"
+                        loading="lazy"
+                      />
+                      <img
+                        src="/static/img/star.svg"
+                        alt="star"
+                        class="w-4 h-4"
+                        width="16"
+                        height="16"
+                        loading="lazy"
+                      />
+                      <img
+                        src="/static/img/star.svg"
+                        alt="star"
+                        class="w-4 h-4"
+                        width="16"
+                        height="16"
+                        loading="lazy"
+                      />
+                      <img
+                        src="/static/img/star.svg"
+                        alt="star"
+                        class="w-4 h-4"
+                        width="16"
+                        height="16"
+                        loading="lazy"
+                      />
+                      <img
+                        src="/static/img/star.svg"
+                        alt="star"
+                        class="w-4 h-4"
+                        width="16"
+                        height="16"
+                        loading="lazy"
+                      />
+                    </div>
+                    <div class="text-base font-normal">4.4</div>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div id="plans" class="bg-white w-full px-6 md:px-10">
+            <div class="flex flex-col items-center w-full max-w-[1024px] mx-auto pt-20 pb-20">
+              <h2 class="text-3xl font-normal text-center mb-3.5">Choose Your Plan</h2>
+              <div class="text-lg text-grey text-center font-light max-w-2xl mb-8">
+                All plans include a 10-day money-back guarantee.
+              </div>
+              <div class="flex justify-center mb-12">
+                <div
+                  class="w-fit rounded-xl border border-red px-6 py-3 text-center text-red text-base flex items-center justify-center gap-2 bg-redLight"
+                >
+                  <img
+                    src="/static/img/clock.svg"
+                    alt="Clock"
+                    width="20"
+                    height="20"
+                    class="w-5 h-5 shrink-0"
+                    aria-hidden="true"
+                  />
+                  <span>Deal Ends Soon</span>
+                </div>
+              </div>
+
+              <div class="w-full max-w-6xl mx-auto">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-start">
+                  <div class="order-3 md:order-1">
+                    <div
+                      class="flex flex-col border rounded-xl border-borderGrey bg-white p-6 box-border min-w-0"
+                    >
+                      <input id="plan-toggle-free" type="checkbox" class="peer hidden" />
+
+                      <div
+                        class="plan-header flex flex-col items-center text-center mb-7 peer-checked:hidden min-w-0"
+                        data-plan-id="free"
+                      >
+                        <h3 class="text-[26px] mb-1">Free forever</h3>
+                        <div class="text-[32px] flex flex-wrap items-center justify-center gap-2">
+                          $0
+                        </div>
+                      </div>
+                      <div class="plan-summary peer-checked:hidden min-w-0" data-plan-id="free">
+                        <div class="flex-1 flex justify-center mb-7">
+                          <ul class="inline-block text-start space-y-3.5 font-light">
+                            <li class="flex items-start gap-3.5">
+                              <img
+                                src="/static/img/x.svg"
+                                alt="not included"
+                                class="w-4 h-4 mt-1"
+                                width="20"
+                                height="20"
+                              />
+                              <div class="flex-1 text-grey">Unlock All Server Locations</div>
+                            </li>
+                            <li class="flex items-start gap-3.5">
+                              <img
+                                src="/static/img/x.svg"
+                                alt="not included"
+                                class="w-4 h-4 mt-1"
+                                width="20"
+                                height="20"
+                              />
+                              <div class="flex-1 text-grey">Fastest Speeds</div>
+                            </li>
+                            <li class="flex items-start gap-3.5">
+                              <img
+                                src="/static/img/x.svg"
+                                alt="not included"
+                                class="w-4 h-4 mt-1"
+                                width="20"
+                                height="20"
+                              />
+                              <div class="flex-1 text-grey">Unblock More Websites</div>
+                            </li>
+                            <li class="flex items-start gap-3.5">
+                              <img
+                                src="/static/img/x.svg"
+                                alt="not included"
+                                class="w-4 h-4 mt-1"
+                                width="20"
+                                height="20"
+                              />
+                              <div class="flex-1 text-grey">BitTorrent (P2P) Support</div>
+                            </li>
+                            <li class="flex items-start gap-3.5">
+                              <img
+                                src="/static/img/x.svg"
+                                alt="not included"
+                                class="w-4 h-4 mt-1"
+                                width="20"
+                                height="20"
+                              />
+                              <div class="flex-1 text-grey">24/7 Customer Support</div>
+                            </li>
+                          </ul>
+                        </div>
+
+                        <a
+                          href="https://addons.mozilla.org/en-US/firefox/addon/1vpn/"
+                          target="_blank"
+                          class="flex w-full h-12 items-center justify-center border border-borderGrey bg-white text-black opacity-50 font-normal rounded-lg"
+                          >Continue Limited</a
+                        >
+                      </div>
+                      <div
+                        class="plan-payment hidden peer-checked:flex flex-col"
+                        data-plan-id="free"
+                      >
+                        <form method="post" action="/payments/select_method/" class="w-full">
+                          <input
+                            type="hidden"
+                            name="csrfmiddlewaretoken"
+                            value="qyxCZHOjyOHrA11HunTWxZq4qLmTLKUQySqnkn2e1lLF2fPJJkMIzw3Ki6wJrdhb"
+                          />
+                          <input type="hidden" name="plan" value="free" />
+                          <div class="flex items-center justify-center mb-4 hover:opacity-75">
+                            <label
+                              for="plan-toggle-free"
+                              class="inline-flex items-center gap-3 back-title p-0 cursor-pointer"
+                              aria-label="Back to plan"
+                            >
+                              <img
+                                src="/static/img/arrow-left.svg"
+                                alt="Back"
+                                width="20"
+                                height="20"
+                                class="w-5 h-5"
+                              />
+                              <span class="text-[26px] mb-1 font-normal leading-normal"
+                                >Free forever</span
+                              >
+                            </label>
+                          </div>
+                          <div class="text-base mb-3.5">Payment Method</div>
+                          <div class="grid grid-cols-1 gap-3.5 mb-5 font-light">
+                            <label
+                              class="flex h-12 border border-borderGrey px-3.5 rounded-lg cursor-pointer items-center gap-1"
+                            >
+                              <input
+                                type="radio"
+                                name="payment_method"
+                                value="stripe"
+                                class="hidden"
+                                checked
+                              />
+                              <img
+                                src="/static/img/credit-card.svg"
+                                alt="Credit Card"
+                                width="20"
+                                height="20"
+                                class="w-5 h-5 inline-block me-3"
+                              />
+                              <span>Credit Card</span>
+                            </label>
+                            <label
+                              class="flex h-12 border border-borderGrey px-3.5 rounded-lg cursor-pointer items-center gap-1"
+                            >
+                              <input
+                                type="radio"
+                                name="payment_method"
+                                value="paypal"
+                                class="hidden"
+                              />
+                              <img
+                                src="/static/img/paypal.svg"
+                                alt="PayPal"
+                                width="20"
+                                height="20"
+                                class="w-5 h-5 inline-block me-3"
+                              />
+                              <span>PayPal</span>
+                            </label>
+                            <label
+                              class="flex h-12 border border-borderGrey px-3.5 rounded-lg cursor-pointer items-center gap-1"
+                            >
+                              <input
+                                type="radio"
+                                name="payment_method"
+                                value="cryptocurrency"
+                                class="hidden"
+                              />
+                              <img
+                                src="/static/img/bitcoin.svg"
+                                alt="Cryptocurrency"
+                                width="20"
+                                height="20"
+                                class="w-5 h-5 inline-block me-3"
+                              />
+                              <span>Cryptocurrency</span>
+                            </label>
+                            <label
+                              class="flex h-12 border border-borderGrey px-3.5 rounded-lg cursor-pointer items-center gap-1"
+                            >
+                              <input
+                                type="radio"
+                                name="payment_method"
+                                value="alipay"
+                                class="hidden"
+                              />
+                              <img
+                                src="/static/img/alipay.svg"
+                                alt="Alipay"
+                                width="20"
+                                height="20"
+                                class="w-5 h-5 inline-block me-3"
+                              />
+                              <span>Alipay</span>
+                            </label>
+                            <label
+                              class="flex h-12 border border-borderGrey px-3.5 rounded-lg cursor-pointer items-center gap-1"
+                            >
+                              <input
+                                type="radio"
+                                name="payment_method"
+                                value="sbp"
+                                class="hidden"
+                              />
+                              <img
+                                src="/static/img/sbp.svg"
+                                alt="SBP"
+                                width="20"
+                                height="20"
+                                class="w-5 h-5 inline-block me-3"
+                              />
+                              <span>SBP</span>
+                            </label>
+                            <label
+                              class="flex h-12 border border-borderGrey px-3.5 rounded-lg cursor-pointer items-center gap-1"
+                            >
+                              <input
+                                type="radio"
+                                name="payment_method"
+                                value="mir"
+                                class="hidden"
+                              />
+                              <img
+                                src="/static/img/mir.svg"
+                                alt="МИР (MIR)"
+                                width="20"
+                                height="20"
+                                class="w-5 h-5 inline-block me-3"
+                              />
+                              <span>MIR</span>
+                            </label>
+                            <label
+                              class="flex h-12 border border-borderGrey px-3.5 rounded-lg cursor-pointer items-center gap-1"
+                            >
+                              <input
+                                type="radio"
+                                name="payment_method"
+                                value="digiseller"
+                                class="hidden"
+                              />
+                              <img
+                                src="/static/img/world.svg"
+                                alt="International"
+                                width="20"
+                                height="20"
+                                class="w-5 h-5 inline-block me-3"
+                              />
+                              <span>More Options</span>
+                            </label>
+                          </div>
+
+                          <div class="text-base mb-3.5">Email</div>
+                          <input
+                            type="email"
+                            name="email"
+                            placeholder="you@example.com"
+                            class="textInput mb-5"
+                            required
+                            aria-required="true"
+                          />
+
+                          <button
+                            type="submit"
+                            class="solidButton w-full h-12 flex items-center justify-center"
+                          >
+                            Continue Limited
+                          </button>
+                        </form>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="order-1 md:order-2">
+                    <div
+                      class="flex flex-col border rounded-xl relative border-blue/70 bg-white p-6 shadow-lg box-border min-w-0"
+                    >
+                      <input id="plan-toggle-yearly" type="checkbox" class="peer hidden" />
+
+                      <div
+                        class="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 z-10 bg-blue text-white text-[10.5px] font-normal px-3.5 py-1 rounded-xl"
+                      >
+                        Most Popular
+                      </div>
+
+                      <div
+                        class="plan-header flex flex-col items-center text-center mb-7 peer-checked:hidden min-w-0"
+                        data-plan-id="yearly"
+                      >
+                        <h3 class="text-[26px] mb-1">Yearly</h3>
+                        <div class="text-[32px] flex flex-wrap items-center justify-center gap-2">
+                          $1.99
+                          <span class="text-red text-[22px] line-through">$2.99</span>
+                        </div>
+                        <div class="text-sm text-grey font-light">per month</div>
+
+                        <div
+                          class="text-sm text-green border border-borderGrey bg-lightGreen mt-3 px-4 py-1.5 rounded-xl"
+                        >
+                          33% Sale + 50% Annual Discount
+                        </div>
+                      </div>
+                      <div class="plan-summary peer-checked:hidden min-w-0" data-plan-id="yearly">
+                        <div class="flex-1 flex justify-center mb-7">
+                          <ul class="inline-block text-start space-y-3.5 font-light">
+                            <li class="flex items-start gap-3.5">
+                              <img
+                                src="/static/img/check.svg"
+                                alt="included"
+                                class="w-4 h-4 mt-1"
+                                width="20"
+                                height="20"
+                              />
+                              <div class="flex-1">Unlock All Server Locations</div>
+                            </li>
+                            <li class="flex items-start gap-3.5">
+                              <img
+                                src="/static/img/check.svg"
+                                alt="included"
+                                class="w-4 h-4 mt-1"
+                                width="20"
+                                height="20"
+                              />
+                              <div class="flex-1">Fastest Speeds</div>
+                            </li>
+                            <li class="flex items-start gap-3.5">
+                              <img
+                                src="/static/img/check.svg"
+                                alt="included"
+                                class="w-4 h-4 mt-1"
+                                width="20"
+                                height="20"
+                              />
+                              <div class="flex-1">Unblock More Websites</div>
+                            </li>
+                            <li class="flex items-start gap-3.5">
+                              <img
+                                src="/static/img/check.svg"
+                                alt="included"
+                                class="w-4 h-4 mt-1"
+                                width="20"
+                                height="20"
+                              />
+                              <div class="flex-1">BitTorrent (P2P) Support</div>
+                            </li>
+                            <li class="flex items-start gap-3.5">
+                              <img
+                                src="/static/img/check.svg"
+                                alt="included"
+                                class="w-4 h-4 mt-1"
+                                width="20"
+                                height="20"
+                              />
+                              <div class="flex-1">24/7 Customer Support</div>
+                            </li>
+                          </ul>
+                        </div>
+
+                        <label
+                          for="plan-toggle-yearly"
+                          role="button"
+                          class="solidButton flex w-full h-12 items-center justify-center font-normal cursor-pointer"
+                        >
+                          Get Premium
+                        </label>
+                      </div>
+                      <div
+                        class="plan-payment hidden peer-checked:flex flex-col"
+                        data-plan-id="yearly"
+                      >
+                        <form method="post" action="/payments/select_method/" class="w-full">
+                          <input
+                            type="hidden"
+                            name="csrfmiddlewaretoken"
+                            value="qyxCZHOjyOHrA11HunTWxZq4qLmTLKUQySqnkn2e1lLF2fPJJkMIzw3Ki6wJrdhb"
+                          />
+                          <input type="hidden" name="plan" value="yearly" />
+                          <div class="flex items-center justify-center mb-4 hover:opacity-75">
+                            <label
+                              for="plan-toggle-yearly"
+                              class="inline-flex items-center gap-3 back-title p-0 cursor-pointer"
+                              aria-label="Back to plan"
+                            >
+                              <img
+                                src="/static/img/arrow-left.svg"
+                                alt="Back"
+                                width="20"
+                                height="20"
+                                class="w-5 h-5"
+                              />
+                              <span class="text-[26px] mb-1 font-normal leading-normal"
+                                >Yearly</span
+                              >
+                            </label>
+                          </div>
+                          <div class="text-base mb-3.5">Payment Method</div>
+                          <div class="grid grid-cols-1 gap-3.5 mb-5 font-light">
+                            <label
+                              class="flex h-12 border border-borderGrey px-3.5 rounded-lg cursor-pointer items-center gap-1"
+                            >
+                              <input
+                                type="radio"
+                                name="payment_method"
+                                value="stripe"
+                                class="hidden"
+                                checked
+                              />
+                              <img
+                                src="/static/img/credit-card.svg"
+                                alt="Credit Card"
+                                width="20"
+                                height="20"
+                                class="w-5 h-5 inline-block me-3"
+                              />
+                              <span>Credit Card</span>
+                            </label>
+                            <label
+                              class="flex h-12 border border-borderGrey px-3.5 rounded-lg cursor-pointer items-center gap-1"
+                            >
+                              <input
+                                type="radio"
+                                name="payment_method"
+                                value="paypal"
+                                class="hidden"
+                              />
+                              <img
+                                src="/static/img/paypal.svg"
+                                alt="PayPal"
+                                width="20"
+                                height="20"
+                                class="w-5 h-5 inline-block me-3"
+                              />
+                              <span>PayPal</span>
+                            </label>
+                            <label
+                              class="flex h-12 border border-borderGrey px-3.5 rounded-lg cursor-pointer items-center gap-1"
+                            >
+                              <input
+                                type="radio"
+                                name="payment_method"
+                                value="cryptocurrency"
+                                class="hidden"
+                              />
+                              <img
+                                src="/static/img/bitcoin.svg"
+                                alt="Cryptocurrency"
+                                width="20"
+                                height="20"
+                                class="w-5 h-5 inline-block me-3"
+                              />
+                              <span>Cryptocurrency</span>
+                            </label>
+                            <label
+                              class="flex h-12 border border-borderGrey px-3.5 rounded-lg cursor-pointer items-center gap-1"
+                            >
+                              <input
+                                type="radio"
+                                name="payment_method"
+                                value="alipay"
+                                class="hidden"
+                              />
+                              <img
+                                src="/static/img/alipay.svg"
+                                alt="Alipay"
+                                width="20"
+                                height="20"
+                                class="w-5 h-5 inline-block me-3"
+                              />
+                              <span>Alipay</span>
+                            </label>
+                            <label
+                              class="flex h-12 border border-borderGrey px-3.5 rounded-lg cursor-pointer items-center gap-1"
+                            >
+                              <input
+                                type="radio"
+                                name="payment_method"
+                                value="sbp"
+                                class="hidden"
+                              />
+                              <img
+                                src="/static/img/sbp.svg"
+                                alt="SBP"
+                                width="20"
+                                height="20"
+                                class="w-5 h-5 inline-block me-3"
+                              />
+                              <span>SBP</span>
+                            </label>
+                            <label
+                              class="flex h-12 border border-borderGrey px-3.5 rounded-lg cursor-pointer items-center gap-1"
+                            >
+                              <input
+                                type="radio"
+                                name="payment_method"
+                                value="mir"
+                                class="hidden"
+                              />
+                              <img
+                                src="/static/img/mir.svg"
+                                alt="МИР (MIR)"
+                                width="20"
+                                height="20"
+                                class="w-5 h-5 inline-block me-3"
+                              />
+                              <span>MIR</span>
+                            </label>
+                            <label
+                              class="flex h-12 border border-borderGrey px-3.5 rounded-lg cursor-pointer items-center gap-1"
+                            >
+                              <input
+                                type="radio"
+                                name="payment_method"
+                                value="digiseller"
+                                class="hidden"
+                              />
+                              <img
+                                src="/static/img/world.svg"
+                                alt="International"
+                                width="20"
+                                height="20"
+                                class="w-5 h-5 inline-block me-3"
+                              />
+                              <span>More Options</span>
+                            </label>
+                          </div>
+
+                          <div class="text-base mb-3.5">Email</div>
+                          <input
+                            type="email"
+                            name="email"
+                            placeholder="you@example.com"
+                            class="textInput mb-5"
+                            required
+                            aria-required="true"
+                          />
+
+                          <button
+                            type="submit"
+                            class="solidButton w-full h-12 flex items-center justify-center"
+                          >
+                            Get Premium
+                          </button>
+                        </form>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="order-2 md:order-3">
+                    <div
+                      class="flex flex-col border rounded-xl border-borderGrey bg-white p-6 box-border min-w-0"
+                    >
+                      <input id="plan-toggle-monthly" type="checkbox" class="peer hidden" />
+
+                      <div
+                        class="plan-header flex flex-col items-center text-center mb-7 peer-checked:hidden min-w-0"
+                        data-plan-id="monthly"
+                      >
+                        <h3 class="text-[26px] mb-1">Monthly</h3>
+                        <div class="text-[32px] flex flex-wrap items-center justify-center gap-2">
+                          $4.99
+                          <span class="text-red text-[22px] line-through">$5.99</span>
+                        </div>
+                        <div class="text-sm text-grey font-light">per month</div>
+                      </div>
+                      <div class="plan-summary peer-checked:hidden min-w-0" data-plan-id="monthly">
+                        <div class="flex-1 flex justify-center mb-7">
+                          <ul class="inline-block text-start space-y-3.5 font-light">
+                            <li class="flex items-start gap-3.5">
+                              <img
+                                src="/static/img/check.svg"
+                                alt="included"
+                                class="w-4 h-4 mt-1"
+                                width="20"
+                                height="20"
+                              />
+                              <div class="flex-1">Unlock All Server Locations</div>
+                            </li>
+                            <li class="flex items-start gap-3.5">
+                              <img
+                                src="/static/img/check.svg"
+                                alt="included"
+                                class="w-4 h-4 mt-1"
+                                width="20"
+                                height="20"
+                              />
+                              <div class="flex-1">Fastest Speeds</div>
+                            </li>
+                            <li class="flex items-start gap-3.5">
+                              <img
+                                src="/static/img/check.svg"
+                                alt="included"
+                                class="w-4 h-4 mt-1"
+                                width="20"
+                                height="20"
+                              />
+                              <div class="flex-1">Unblock More Websites</div>
+                            </li>
+                            <li class="flex items-start gap-3.5">
+                              <img
+                                src="/static/img/check.svg"
+                                alt="included"
+                                class="w-4 h-4 mt-1"
+                                width="20"
+                                height="20"
+                              />
+                              <div class="flex-1">BitTorrent (P2P) Support</div>
+                            </li>
+                            <li class="flex items-start gap-3.5">
+                              <img
+                                src="/static/img/check.svg"
+                                alt="included"
+                                class="w-4 h-4 mt-1"
+                                width="20"
+                                height="20"
+                              />
+                              <div class="flex-1">24/7 Customer Support</div>
+                            </li>
+                          </ul>
+                        </div>
+
+                        <label
+                          for="plan-toggle-monthly"
+                          role="button"
+                          class="solidButton flex w-full h-12 items-center justify-center font-normal cursor-pointer"
+                        >
+                          Get Premium
+                        </label>
+                      </div>
+                      <div
+                        class="plan-payment hidden peer-checked:flex flex-col"
+                        data-plan-id="monthly"
+                      >
+                        <form method="post" action="/payments/select_method/" class="w-full">
+                          <input
+                            type="hidden"
+                            name="csrfmiddlewaretoken"
+                            value="qyxCZHOjyOHrA11HunTWxZq4qLmTLKUQySqnkn2e1lLF2fPJJkMIzw3Ki6wJrdhb"
+                          />
+                          <input type="hidden" name="plan" value="monthly" />
+                          <div class="flex items-center justify-center mb-4 hover:opacity-75">
+                            <label
+                              for="plan-toggle-monthly"
+                              class="inline-flex items-center gap-3 back-title p-0 cursor-pointer"
+                              aria-label="Back to plan"
+                            >
+                              <img
+                                src="/static/img/arrow-left.svg"
+                                alt="Back"
+                                width="20"
+                                height="20"
+                                class="w-5 h-5"
+                              />
+                              <span class="text-[26px] mb-1 font-normal leading-normal"
+                                >Monthly</span
+                              >
+                            </label>
+                          </div>
+                          <div class="text-base mb-3.5">Payment Method</div>
+                          <div class="grid grid-cols-1 gap-3.5 mb-5 font-light">
+                            <label
+                              class="flex h-12 border border-borderGrey px-3.5 rounded-lg cursor-pointer items-center gap-1"
+                            >
+                              <input
+                                type="radio"
+                                name="payment_method"
+                                value="stripe"
+                                class="hidden"
+                                checked
+                              />
+                              <img
+                                src="/static/img/credit-card.svg"
+                                alt="Credit Card"
+                                width="20"
+                                height="20"
+                                class="w-5 h-5 inline-block me-3"
+                              />
+                              <span>Credit Card</span>
+                            </label>
+                            <label
+                              class="flex h-12 border border-borderGrey px-3.5 rounded-lg cursor-pointer items-center gap-1"
+                            >
+                              <input
+                                type="radio"
+                                name="payment_method"
+                                value="paypal"
+                                class="hidden"
+                              />
+                              <img
+                                src="/static/img/paypal.svg"
+                                alt="PayPal"
+                                width="20"
+                                height="20"
+                                class="w-5 h-5 inline-block me-3"
+                              />
+                              <span>PayPal</span>
+                            </label>
+                            <label
+                              class="flex h-12 border border-borderGrey px-3.5 rounded-lg cursor-pointer items-center gap-1"
+                            >
+                              <input
+                                type="radio"
+                                name="payment_method"
+                                value="cryptocurrency"
+                                class="hidden"
+                              />
+                              <img
+                                src="/static/img/bitcoin.svg"
+                                alt="Cryptocurrency"
+                                width="20"
+                                height="20"
+                                class="w-5 h-5 inline-block me-3"
+                              />
+                              <span>Cryptocurrency</span>
+                            </label>
+                            <label
+                              class="flex h-12 border border-borderGrey px-3.5 rounded-lg cursor-pointer items-center gap-1"
+                            >
+                              <input
+                                type="radio"
+                                name="payment_method"
+                                value="alipay"
+                                class="hidden"
+                              />
+                              <img
+                                src="/static/img/alipay.svg"
+                                alt="Alipay"
+                                width="20"
+                                height="20"
+                                class="w-5 h-5 inline-block me-3"
+                              />
+                              <span>Alipay</span>
+                            </label>
+                            <label
+                              class="flex h-12 border border-borderGrey px-3.5 rounded-lg cursor-pointer items-center gap-1"
+                            >
+                              <input
+                                type="radio"
+                                name="payment_method"
+                                value="sbp"
+                                class="hidden"
+                              />
+                              <img
+                                src="/static/img/sbp.svg"
+                                alt="SBP"
+                                width="20"
+                                height="20"
+                                class="w-5 h-5 inline-block me-3"
+                              />
+                              <span>SBP</span>
+                            </label>
+                            <label
+                              class="flex h-12 border border-borderGrey px-3.5 rounded-lg cursor-pointer items-center gap-1"
+                            >
+                              <input
+                                type="radio"
+                                name="payment_method"
+                                value="mir"
+                                class="hidden"
+                              />
+                              <img
+                                src="/static/img/mir.svg"
+                                alt="МИР (MIR)"
+                                width="20"
+                                height="20"
+                                class="w-5 h-5 inline-block me-3"
+                              />
+                              <span>MIR</span>
+                            </label>
+                            <label
+                              class="flex h-12 border border-borderGrey px-3.5 rounded-lg cursor-pointer items-center gap-1"
+                            >
+                              <input
+                                type="radio"
+                                name="payment_method"
+                                value="digiseller"
+                                class="hidden"
+                              />
+                              <img
+                                src="/static/img/world.svg"
+                                alt="International"
+                                width="20"
+                                height="20"
+                                class="w-5 h-5 inline-block me-3"
+                              />
+                              <span>More Options</span>
+                            </label>
+                          </div>
+
+                          <div class="text-base mb-3.5">Email</div>
+                          <input
+                            type="email"
+                            name="email"
+                            placeholder="you@example.com"
+                            class="textInput mb-5"
+                            required
+                            aria-required="true"
+                          />
+
+                          <button
+                            type="submit"
+                            class="solidButton w-full h-12 flex items-center justify-center"
+                          >
+                            Get Premium
+                          </button>
+                        </form>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div id="faq" class="bg-bgGrey w-full px-6 md:px-10">
+            <div class="flex flex-col items-center w-full max-w-[1024px] mx-auto py-20">
+              <div class="flex flex-col items-center w-full max-w-[1024px] mx-auto">
+                <h2 class="text-3xl font-normal text-center mb-3.5">Frequently Asked Questions</h2>
+                <div class="text-lg text-grey text-center font-light max-w-2xl mb-14">
+                  If you have any other questions, feel free to
+                  <a href="/contact-us/" class="blueLink">contact us</a>.
+                </div>
+
+                <div class="faq-wrapper w-full max-w-[768px] mx-auto mb-4 box-border min-w-0">
+                  <label
+                    for="faq-1"
+                    class="faq-item relative block bg-white border border-borderGrey rounded-xl hover:border-blue/70 cursor-pointer overflow-hidden default-transition box-border min-w-0"
+                  >
+                    <input id="faq-1" type="checkbox" class="peer sr-only" />
+                    <img
+                      width="20"
+                      height="20"
+                      class="w-5 h-5 text-gray-500 faq-question-icon peer-checked:rotate-180 transition-transform duration-150 absolute right-6 top-6"
+                      src="/static/img/chevron-down.svg"
+                      alt="toggle"
+                    />
+                    <div class="flex items-center justify-between p-6 pr-12">
+                      <h3 class="text-base font-normal">What is 1VPN?</h3>
+                    </div>
+                    <div
+                      class="faq-answer hidden peer-checked:block px-6 pb-6 text-base text-grey leading-relaxed font-light"
+                    >
+                      1VPN is a browser extension and Android app that changes your IP address by
+                      routing your internet traffic through one of our secure servers.
+                    </div>
+                  </label>
+                </div>
+
+                <div class="faq-wrapper w-full max-w-[768px] mx-auto mb-4 box-border min-w-0">
+                  <label
+                    for="faq-2"
+                    class="faq-item relative block bg-white border border-borderGrey rounded-xl hover:border-blue/70 cursor-pointer overflow-hidden default-transition box-border min-w-0"
+                  >
+                    <input id="faq-2" type="checkbox" class="peer sr-only" />
+                    <img
+                      width="20"
+                      height="20"
+                      class="w-5 h-5 text-gray-500 faq-question-icon peer-checked:rotate-180 transition-transform duration-150 absolute right-6 top-6"
+                      src="/static/img/chevron-down.svg"
+                      alt="toggle"
+                    />
+                    <div class="flex items-center justify-between p-6 pr-12">
+                      <h3 class="text-base font-normal">Why should I use 1VPN?</h3>
+                    </div>
+                    <div
+                      class="faq-answer hidden peer-checked:block px-6 pb-6 text-base text-grey leading-relaxed font-light"
+                    >
+                      1VPN can be used to access region-restricted content, prevent ISPs and network
+                      administrators from knowing which websites you visit, bypass internet
+                      censorship, and protect against IP address-based tracking.
+                    </div>
+                  </label>
+                </div>
+
+                <div class="faq-wrapper w-full max-w-[768px] mx-auto mb-4 box-border min-w-0">
+                  <label
+                    for="faq-3"
+                    class="faq-item relative block bg-white border border-borderGrey rounded-xl hover:border-blue/70 cursor-pointer overflow-hidden default-transition box-border min-w-0"
+                  >
+                    <input id="faq-3" type="checkbox" class="peer sr-only" />
+                    <img
+                      width="20"
+                      height="20"
+                      class="w-5 h-5 text-gray-500 faq-question-icon peer-checked:rotate-180 transition-transform duration-150 absolute right-6 top-6"
+                      src="/static/img/chevron-down.svg"
+                      alt="toggle"
+                    />
+                    <div class="flex items-center justify-between p-6 pr-12">
+                      <h3 class="text-base font-normal">Is 1VPN secure and private?</h3>
+                    </div>
+                    <div
+                      class="faq-answer hidden peer-checked:block px-6 pb-6 text-base text-grey leading-relaxed font-light"
+                    >
+                      Yes. The browser extension uses SSL (TLS) encryption. The Android app uses
+                      VLESS with Reality, which encrypts traffic using X25519 and ChaCha20-Poly1305.
+                      We have a strict no-logs policy and do not collect or store your internet
+                      traffic.
+                    </div>
+                  </label>
+                </div>
+
+                <div class="faq-wrapper w-full max-w-[768px] mx-auto mb-4 box-border min-w-0">
+                  <label
+                    for="faq-4"
+                    class="faq-item relative block bg-white border border-borderGrey rounded-xl hover:border-blue/70 cursor-pointer overflow-hidden default-transition box-border min-w-0"
+                  >
+                    <input id="faq-4" type="checkbox" class="peer sr-only" />
+                    <img
+                      width="20"
+                      height="20"
+                      class="w-5 h-5 text-gray-500 faq-question-icon peer-checked:rotate-180 transition-transform duration-150 absolute right-6 top-6"
+                      src="/static/img/chevron-down.svg"
+                      alt="toggle"
+                    />
+                    <div class="flex items-center justify-between p-6 pr-12">
+                      <h3 class="text-base font-normal">
+                        How many server locations are available?
+                      </h3>
+                    </div>
+                    <div
+                      class="faq-answer hidden peer-checked:block px-6 pb-6 text-base text-grey leading-relaxed font-light"
+                    >
+                      We offer 32 server locations in the following cities:<br /><br />Australia:
+                      Melbourne, Sydney<br />Brazil: São Paulo<br />Canada: Toronto<br />Chile:
+                      Santiago<br />France: Paris<br />Germany: Frankfurt<br />India: Bangalore,
+                      Delhi, Mumbai<br />Israel: Tel Aviv<br />Japan: Osaka, Tokyo<br />Mexico:
+                      Mexico City<br />Netherlands: Amsterdam<br />Poland: Warsaw<br />Singapore:
+                      Singapore<br />South Africa: Johannesburg<br />South Korea: Seoul<br />Spain:
+                      Madrid<br />Sweden: Stockholm<br />United Kingdom: London, Manchester<br />United
+                      States: Atlanta, Chicago, Dallas, Honolulu, Los Angeles, Miami, New York, San
+                      Francisco, Seattle
+                    </div>
+                  </label>
+                </div>
+
+                <div class="faq-wrapper w-full max-w-[768px] mx-auto mb-4 box-border min-w-0">
+                  <label
+                    for="faq-5"
+                    class="faq-item relative block bg-white border border-borderGrey rounded-xl hover:border-blue/70 cursor-pointer overflow-hidden default-transition box-border min-w-0"
+                  >
+                    <input id="faq-5" type="checkbox" class="peer sr-only" />
+                    <img
+                      width="20"
+                      height="20"
+                      class="w-5 h-5 text-gray-500 faq-question-icon peer-checked:rotate-180 transition-transform duration-150 absolute right-6 top-6"
+                      src="/static/img/chevron-down.svg"
+                      alt="toggle"
+                    />
+                    <div class="flex items-center justify-between p-6 pr-12">
+                      <h3 class="text-base font-normal">
+                        How many devices can be connected simultaneously?
+                      </h3>
+                    </div>
+                    <div
+                      class="faq-answer hidden peer-checked:block px-6 pb-6 text-base text-grey leading-relaxed font-light"
+                    >
+                      Up to 10 devices can be connected to 1VPN simultaneously.
+                    </div>
+                  </label>
+                </div>
+
+                <div class="faq-wrapper w-full max-w-[768px] mx-auto mb-4 box-border min-w-0">
+                  <label
+                    for="faq-6"
+                    class="faq-item relative block bg-white border border-borderGrey rounded-xl hover:border-blue/70 cursor-pointer overflow-hidden default-transition box-border min-w-0"
+                  >
+                    <input id="faq-6" type="checkbox" class="peer sr-only" />
+                    <img
+                      width="20"
+                      height="20"
+                      class="w-5 h-5 text-gray-500 faq-question-icon peer-checked:rotate-180 transition-transform duration-150 absolute right-6 top-6"
+                      src="/static/img/chevron-down.svg"
+                      alt="toggle"
+                    />
+                    <div class="flex items-center justify-between p-6 pr-12">
+                      <h3 class="text-base font-normal">Is 1VPN open source?</h3>
+                    </div>
+                    <div
+                      class="faq-answer hidden peer-checked:block px-6 pb-6 text-base text-grey leading-relaxed font-light"
+                    >
+                      Yes, our code is publicly available on
+                      <a href="https://github.com/1vpn" class="blueLink" target="_blank">GitHub</a>.
+                    </div>
+                  </label>
+                </div>
+
+                <div class="faq-wrapper w-full max-w-[768px] mx-auto mb-4 box-border min-w-0">
+                  <label
+                    for="faq-7"
+                    class="faq-item relative block bg-white border border-borderGrey rounded-xl hover:border-blue/70 cursor-pointer overflow-hidden default-transition box-border min-w-0"
+                  >
+                    <input id="faq-7" type="checkbox" class="peer sr-only" />
+                    <img
+                      width="20"
+                      height="20"
+                      class="w-5 h-5 text-gray-500 faq-question-icon peer-checked:rotate-180 transition-transform duration-150 absolute right-6 top-6"
+                      src="/static/img/chevron-down.svg"
+                      alt="toggle"
+                    />
+                    <div class="flex items-center justify-between p-6 pr-12">
+                      <h3 class="text-base font-normal">Is IPv6 supported?</h3>
+                    </div>
+                    <div
+                      class="faq-answer hidden peer-checked:block px-6 pb-6 text-base text-grey leading-relaxed font-light"
+                    >
+                      Yes, all our servers support both IPv6 and IPv4.
+                    </div>
+                  </label>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div id="downloads" class="bg-white w-full px-6 md:px-10">
+            <div class="flex flex-col items-center w-full max-w-[1024px] md:mx-auto py-20">
+              <h2 class="text-3xl font-normal text-center mb-3.5">Download 1VPN</h2>
+              <div class="text-lg text-grey text-center font-light max-w-2xl mb-14">
+                Install on your browser or phone.
+              </div>
+              <div
+                class="flex flex-col md:flex-row items-stretch justify-center gap-6 md:gap-8 w-full"
+              >
+                <div
+                  class="w-full flex flex-col items-center justify-between border border-borderGrey rounded-xl p-6 h-full box-border"
+                >
+                  <div
+                    class="w-14 h-14 rounded-2xl mb-5 flex items-center justify-center"
+                    style="background-color: #f1f1f3"
+                  >
+                    <img
+                      src="/static/img/chrome.svg"
+                      alt="Chrome logo"
+                      class="object-contain w-8 h-8 mx-auto"
+                      width="32"
+                      height="32"
+                      loading="lazy"
+                    />
+                  </div>
+                  <h3 class="text-lg text-center w-full mb-1">Chrome</h3>
+                  <div class="text-grey font-light text-center w-full mb-5">
+                    Extension for Chrome
+                  </div>
+                  <div class="w-full">
+                    <a
+                      href="https://chromewebstore.google.com/detail/akcocjjpkmlniicdeemdceeajlmoabhg"
+                      class="solidButton w-full text-center"
+                      target="_blank"
+                      >Download</a
+                    >
+                  </div>
+                </div>
+
+                <div
+                  class="w-full flex flex-col items-center justify-between border border-borderGrey rounded-xl p-6 h-full box-border"
+                >
+                  <div
+                    class="w-14 h-14 rounded-2xl mb-5 flex items-center justify-center"
+                    style="background-color: #deecfe"
+                  >
+                    <img
+                      src="/static/img/edge.svg"
+                      alt="Edge logo"
+                      class="object-contain w-8 h-8 mx-auto"
+                      width="32"
+                      height="32"
+                      loading="lazy"
+                    />
+                  </div>
+                  <h3 class="text-lg text-center w-full mb-1">Edge</h3>
+                  <div class="text-grey font-light text-center w-full mb-5">Extension for Edge</div>
+                  <div class="w-full">
+                    <a
+                      href="https://microsoftedge.microsoft.com/addons/detail/dalhgafbhpdolibignjckpmiejgfddjp"
+                      class="solidButton w-full text-center"
+                      target="_blank"
+                      >Download</a
+                    >
+                  </div>
+                </div>
+
+                <div
+                  class="w-full flex flex-col items-center justify-between border border-borderGrey rounded-xl p-6 h-full box-border"
+                >
+                  <div
+                    class="w-14 h-14 rounded-2xl mb-5 flex items-center justify-center"
+                    style="background-color: #fff5e7"
+                  >
+                    <img
+                      src="/static/img/firefox.svg"
+                      alt="Firefox logo"
+                      class="object-contain w-8 h-8 mx-auto"
+                      width="32"
+                      height="32"
+                      loading="lazy"
+                    />
+                  </div>
+                  <h3 class="text-lg text-center w-full mb-1">Firefox</h3>
+                  <div class="text-grey font-light text-center w-full mb-5">
+                    Extension for Firefox
+                  </div>
+                  <div class="w-full">
+                    <a
+                      href="https://addons.mozilla.org/en-US/firefox/addon/1vpn/"
+                      class="solidButton w-full text-center"
+                      target="_blank"
+                      >Download</a
+                    >
+                  </div>
+                </div>
+
+                <div
+                  class="w-full flex flex-col items-center justify-between border border-borderGrey rounded-xl p-6 h-full box-border"
+                >
+                  <div
+                    class="w-14 h-14 rounded-2xl mb-5 flex items-center justify-center"
+                    style="background-color: #e0fce9"
+                  >
+                    <img
+                      src="/static/img/google-play.svg"
+                      alt="Android logo"
+                      class="object-contain w-8 h-8 mx-auto"
+                      width="32"
+                      height="32"
+                      loading="lazy"
+                    />
+                  </div>
+                  <h3 class="text-lg text-center w-full mb-1">Android</h3>
+                  <div class="text-grey font-light text-center w-full mb-5">App for Android</div>
+                  <div class="w-full">
+                    <a
+                      href="https://play.google.com/store/apps/details?id=com.one.vpnapp"
+                      class="solidButton w-full text-center"
+                      target="_blank"
+                      >Download</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="flex w-full justify-center bg-bgGrey py-[70px] px-6 md:px-10">
+      <div class="flex flex-col items-center w-[512px] md:w-[1024px]">
+        <div
+          class="grid grid-cols-2 md:flex md:flex-row justify-between items-start md:items-stretch w-full mx-4 md:mx-16 gap-6 md:gap-0 mb-11"
+        >
+          <div class="mx-auto text-center md:mx-0 md:text-start self-start md:self-auto">
+            <img
+              src="/static/img/logo.svg"
+              alt="1VPN logo"
+              class="h-6 mb-3.5 block mx-auto md:mx-0"
+              height="24"
+              width="auto"
+            />
+            <div class="text-grey font-light text-sm max-w-xs">Simple & Secure VPN</div>
+            <form action="/set_language/" method="post" class="mt-3 max-w-xs">
+              <input
+                type="hidden"
+                name="csrfmiddlewaretoken"
+                value="qyxCZHOjyOHrA11HunTWxZq4qLmTLKUQySqnkn2e1lLF2fPJJkMIzw3Ki6wJrdhb"
+              />
+              <input type="hidden" name="next" value="/" />
+              <label for="footer-language" class="sr-only">Select language</label>
+              <select
+                id="footer-language"
+                name="language"
+                onchange="this.form.submit()"
+                class="inline-block min-w-max bg-white border border-borderGrey rounded-lg text-xs font-light h-8 py-1.5 ps-2 pe-6 rtl:bg-[position:left_0.5rem_center] focus:outline-none focus:ring-2 focus:ring-blue"
+              >
+                <option value="en" selected>English</option>
+
+                <option value="ru">Русский</option>
+
+                <option value="uk">Українська</option>
+
+                <option value="tr">Türkçe</option>
+
+                <option value="ar">العربيّة</option>
+
+                <option value="fa">فارسی</option>
+
+                <option value="zh-hans">简体中文</option>
+
+                <option value="ko">한국어</option>
+
+                <option value="ja">日本語</option>
+
+                <option value="vi">Tiếng Việt</option>
+
+                <option value="id">Bahasa Indonesia</option>
+
+                <option value="de">Deutsch</option>
+
+                <option value="pt-br">Português</option>
+
+                <option value="es">Español</option>
+
+                <option value="fr">Français</option>
+              </select>
+              <noscript>
+                <button type="submit" class="link">Go</button>
+              </noscript>
+            </form>
+          </div>
+          <div class="footerColumn">
+            <h4 class="footerTitle">Company</h4>
+            <a href="/contact-us/" class="link">Contact Us</a>
+            <a href="/privacy-policy/" class="link">Privacy Policy</a>
+            <a href="/terms-of-service/" class="link">Terms of Service</a>
+            <a href="/refund-policy/" class="link">Refund Policy</a>
+          </div>
+          <div class="footerColumn">
+            <h4 class="footerTitle">Download</h4>
+            <a
+              href="https://chromewebstore.google.com/detail/akcocjjpkmlniicdeemdceeajlmoabhg"
+              target="_blank"
+              class="link"
+              >Chrome</a
+            >
+            <a
+              href="https://microsoftedge.microsoft.com/addons/detail/dalhgafbhpdolibignjckpmiejgfddjp"
+              target="_blank"
+              class="link"
+              >Edge</a
+            >
+            <a
+              href="https://addons.mozilla.org/en-US/firefox/addon/1vpn"
+              target="_blank"
+              class="link"
+              >Firefox</a
+            >
+            <a
+              href="https://play.google.com/store/apps/details?id=com.one.vpnapp"
+              target="_blank"
+              class="link"
+              >Android</a
+            >
+          </div>
+          <div class="footerColumn">
+            <h4 class="footerTitle">Social</h4>
+            <a href="https://github.com/1vpn" target="_blank" class="link">GitHub</a>
+            <a href="https://twitter.com/1VPNofficial" target="_blank" class="link">Twitter</a>
+            <a href="https://www.reddit.com/r/1VPN" target="_blank" class="link">Reddit</a>
+            <a href="/cdn-cgi/l/email-protection#e1828e8f95808295a1d097918fcf8e9386" class="link"
+              >Email</a
+            >
+          </div>
+        </div>
+        <div class="flex justify-between border-t border-t-borderGrey w-full pt-7">
+          <div class="text-xs text-grey font-light text-center">© 2026 1Security Inc.</div>
+          <div class="text-xs text-grey font-light text-center">
+            Trusted by Over 3 Million Users
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script
+      data-cfasync="false"
+      src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"
+    ></script>
+    <script
+      type="module"
+      src="https://static.cloudflareinsights.com/beacon.min.js/v4513226cdae34746b4dedf0b4dfa099e1781791509496"
+      integrity="sha512-ZE9pZaUXND66v380QUtch/5sE9tPFh2zg45pR2PB0CVkCtOREv2AJKkSidISWkysEuQ0EH8faUU5du78bx87UQ=="
+      data-cf-beacon='{"version":"2024.11.0","token":"be9892fd9f5e408884421ae70296111e","r":1}'
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

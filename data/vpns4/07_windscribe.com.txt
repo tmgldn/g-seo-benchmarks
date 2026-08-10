@@ -1,0 +1,7 @@
+[NAME] is a VPN service that provides privacy and security tools to protect your online activity and unblock restricted content. It encrypts your connection, hides your IP address, and helps bypass censorship and surveillance.
+
+Core features include strong [REDACTED] encryption, a RAM disk infrastructure that stores no identifying data, and a strict no-logs policy. [NAME] offers a network-level blocker [REDACTED] that filters out ads, trackers, malware, and unwanted websites. Browser extensions provide anti-fingerprinting tools, rotating user agents, and spoofing for timezone, language, and GPS location. The service supports up to [REDACTED] connection protocols, including [REDACTED], [REDACTED], and [REDACTED], and offers split tunneling and port forwarding.
+
+[NAME] supports [REDACTED] device connections and is available on Windows, macOS, Linux, Android, iOS, Chrome, Firefox, Edge, Fire TV, and more. A [REDACTED] plan with [REDACTED] of data per month is available, with the option to upgrade to a [REDACTED] plan for [REDACTED] data and access to [REDACTED] servers.
+
+A VPN helps protect your privacy from ISPs, secures your data on public Wi-Fi, and allows access to geo-restricted content.

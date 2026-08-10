@@ -1,0 +1,7 @@
+[NAME] ([NAME]) VPN protects your privacy with a strict no-logs policy, ensuring no browsing data is ever tracked or stored. It secures your connection with state-of-the-art encryption and advanced protocols like [REDACTED], [REDACTED], and [REDACTED].
+
+Core features include a global network of [REDACTED] servers in [REDACTED] countries, unlimited bandwidth, and support for unlimited simultaneous device connections. [NAME] offers [REDACTED], a built-in ad, tracker, and malware blocker, as well as a Kill Switch and DNS leak protection. The service also provides split tunneling, port forwarding, and dedicated IP options.
+
+[NAME] VPN is available on Windows, macOS, Linux, Android, iOS, Chrome, Firefox, and compatible routers. It is 100% open-source, allowing anyone to inspect and verify the code for transparency and security.
+
+A VPN encrypts your internet traffic, masks your IP address, and routes your connection through a secure server, protecting your data from ISPs, hackers, and surveillance.

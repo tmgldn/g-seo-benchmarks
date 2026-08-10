@@ -10,6 +10,9 @@
   "dependencies": {
     "@faker-js/faker": "^10.5.0",
     "@quentinroy/latin-square": "^1.1.1",
+    "@types/jsdom": "^28.0.3",
+    "html2pug": "^4.0.0",
+    "jsdom": "^29.1.1",
     "openai": "^6.46.0"
   },
   "prettier": {

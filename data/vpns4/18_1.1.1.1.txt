@@ -1,0 +1,7 @@
+[NAME] is a free app that makes your internet connection safer by replacing the connection between your device and the internet with a modern, optimised protocol. It prevents snoopers, including your ISP, from seeing the sites and apps you use.
+
+Core features include encryption for more of your traffic, a massive global network for fast and reliable connections, and [REDACTED] for access to a larger network with reduced latency. The service is available on macOS, Windows, Linux, iOS, and Android.
+
+[NAME] is built on [NAME]'s network, which powers security and performance for over [REDACTED] internet properties. It provides privacy without selling your data or tracking your activity.
+
+A VPN or privacy service like [NAME] encrypts your connection and routes it through a secure network, protecting your data from surveillance and interception.

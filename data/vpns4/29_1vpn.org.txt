@@ -1,0 +1,7 @@
+[NAME] provides simple and secure VPN access with unlimited data, strong encryption, and a strict no-logs policy. It allows users to bypass internet censorship, browse privately, and unblock region-locked content.
+
+Core features include a free tier with no registration required, secure encryption, unlimited data, fast speeds, and support for up to [REDACTED] simultaneous device connections. [NAME] is available as a browser extension for Chrome, Edge, and Firefox, as well as an Android app.
+
+The service offers access to [REDACTED] server locations worldwide, with support for [REDACTED] and [REDACTED] protocols. It is open-source, supports both IPv4 and IPv6, and provides a user-friendly interface.
+
+A VPN changes your IP address and encrypts your traffic, protecting your privacy and allowing you to access content from different regions.

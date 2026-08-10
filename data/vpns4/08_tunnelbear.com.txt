@@ -1,0 +1,7 @@
+[NAME] encrypts your internet connection to keep your online activity private on any network. It provides a simple and secure way to browse the web, with apps that are easy to use on all your devices.
+
+Core features include [REDACTED], a strict no-logs policy, and a global server network optimised for speed. [NAME] offers protection against password and data theft, access to global content, and the ability to bypass local censorship. It prevents IP-based tracking by assigning you a new IP address and works quietly in the background once connected.
+
+The service allows you to browse the internet from [REDACTED] and is available on Mac, Windows, iOS, and Android. [NAME] is [REDACTED], ensuring transparency and trust.
+
+A VPN creates a secure tunnel between your device and the internet, making it difficult for anyone to monitor or intercept your online activity.

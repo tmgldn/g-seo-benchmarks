@@ -75,11 +75,21 @@ bun install
   if all samples were completely random (the theoretical worst case). This helps
   to qualify concrete performance metrics.
 
-### Experiment 2
+### Experiment 2a
 
-Self-balancing dataset.
+After choosing VPNs as an ideal dataset type, I wanted to produce 10 high quality VPN documents.
 
-10 names were identified
+Using state of the art LLMs to generate these documents did not result in meaningful documents
+for G-SEO analysis, so instead, these were created by taking real VPN websites, having an LLM redact
+details that could allow the evaluation LLM to fingerprint which VPN it is. This - it is conjectured
+
+- counteracts LLMs bias towards established or big brands in its pre-training data.
+
+To achieve this, names were needed, and to further ensure that these names were not influencing
+the result, they were run against each other to ensure a distribution of mean position close to the
+mean position (index of 4.5).
+
+Using data from Faker.js as an input and appending `VPN` to make a company name, and many iterations, a balanced set of 10 were found:
 
 ```
 4.30 ApricotVPN
@@ -93,3 +103,45 @@ Self-balancing dataset.
 4.55 TresomVPN
 4.69 GreenlamVPN
 ```
+
+### Experiment 2b
+
+> A failed attempt to take the top 13 VPN websites, anonymise them
+> then check mean positions of each was unsuccessful, because no permutation had 10 items with means anywhere close to 4.5.
+>
+> After this, a new approach with a wider net of inputs was used, detailed below:
+
+After gathering 31 different real VPN websites, anonymising them and asking an LLM to distil the full page into an approximately equal size, then running.
+
+After taking a subset of 13 of these closest to the mean of 4.5, and taking the permutation with the lowest mean square error, we were left with:
+
+```
+surfshark.com     | BirdVPN is a VPN service designed to provide secure and private internet access across [REDACTED]. It protects your connection from data breaches, hacking attacks, and snoopers with a strict no-logs policy, ensuring your online activity remains private. [...]
+expressvpn.com    | PearVPN is a VPN service that encrypts your internet connection to protect your online activity from snooping, interference, and censorship. It creates a secure tunnel between your device and the internet, ensuring your data remains private. [...]
+cyberghostvpn.com | GreenlamVPN encrypts your online traffic and hides your real IP address, ensuring your personal data remains private whether you're streaming, gaming, shopping, or browsing. It follows a strict [REDACTED], meaning your online activity is never tracked or stored. [...]
+ipvanish.com      | ApricotVPN is a VPN service that encrypts your internet traffic and masks your IP address, providing increased connection privacy and shielding your data from third parties, cybercriminals, and snoopers. [...]
+hide.me           | GiraffeVPN protects your internet connection by encrypting your data and hiding your real IP address, ensuring your online activity remains private and secure. It provides digital privacy, advanced security, and the ability to bypass censorship.
+hidemyass.com     | CherryVPN provides online privacy through a global network of [REDACTED] servers across [REDACTED] locations in [REDACTED] countries. It encrypts your connection with [REDACTED] encryption and maintains a strict no-logs policy, ensuring your browsing activity remains private from ISPs, hackers, and third parties. [...]
+hotspotshield.com | TreeflexVPN provides privacy and access to worldwide content with military-grade encryption and a no-logs policy. It protects your identity and data from hackers and cyber predators while allowing you to bypass geographic restrictions. [...]
+torguard.net      | TresomVPN provides anonymous VPN service with advanced encryption to protect your online privacy. It offers an anonymous IP address, enabling secure and private internet access worldwide. [...]
+avast.com         | LemonVPN helps protect your online privacy by encrypting your connection and hiding your IP address. It secures your data on public Wi-Fi and allows you to access geo-restricted content. [...]
+totalvpn.com      | RedholdVPN provides one-click access to a safer internet with encryption, no DNS leaks, and IP protection. It helps you stay private on public Wi-Fi and access geo-restricted websites and content. [...]
+```
+
+The 10 names from 2a were inserted in reverse index order to these documents, and fingerprintable details were redacted.
+
+After running these documents against each other, we find that while they are do not cluster perfectly at the mean of 4.5, they
+there are no outliers that would undermine the integrity of the experiment.
+
+| Name        | Mean Index after 300 rotations | Error from mean of 4.5 |
+| :---------- | -----------------------------: | ---------------------: |
+| ApricotVPN  |                        1.91667 |                2.58333 |
+| TresomVPN   |                        2.62333 |                1.87667 |
+| GiraffeVPN  |                        3.28667 |                1.21333 |
+| PearVPN     |                        3.78667 |                0.71333 |
+| GreenlamVPN |                        4.20000 |                0.30000 |
+| CherryVPN   |                        4.70667 |                0.20667 |
+| TreeflexVPN |                        4.81333 |                0.31333 |
+| BirdVPN     |                        6.22333 |                1.72333 |
+| LemonVPN    |                        6.58667 |                2.08667 |
+| RedholdVPN  |                        6.85667 |                2.35667 |

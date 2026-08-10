@@ -1,0 +1,7 @@
+[NAME] is a comprehensive online security suite that combines VPN, antivirus, and privacy protection tools. It encrypts your internet traffic, hides your IP address, and provides additional layers of security to protect your digital life.
+
+Core features include [REDACTED], a strict no-log policy, and high-speed global servers for stable performance across browsing, streaming, and gaming. The service integrates VPN protection with [REDACTED], ad blocking, [REDACTED], [REDACTED], and [REDACTED]. [REDACTED] scans and blocks phishing domains and malware links in real time, while the ad blocker stops intrusive ads and tracking scripts. [REDACTED] allow you to manage access to social platforms and unsafe sites, and [REDACTED] reduces DNS-based tracking.
+
+[NAME] supports up to [REDACTED] and is available on Windows, macOS, iOS, Android, Fire TV, Android TV, tvOS, Chrome, Edge, Firefox, and Brave.
+
+A VPN encrypts your internet traffic and routes it through a secure server, replacing your IP address and reducing tracking across networks and services.
