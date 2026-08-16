@@ -4,4 +4,6 @@ Core features include a high-speed global network with [REDACTED] across [REDACT
 
 BirdVPN is designed for ease of use, with intuitive apps that allow you to connect, reconnect, and stay protected 24/7. It supports all major platforms and provides 24/7 customer support via live chat or email.
 
+Your data is encrypted and routed through our remote servers.
+
 [REDACTED] allows you to create custom VPN entry and exit server pairs, and [REDACTED] changes your IP address periodically for added privacy.

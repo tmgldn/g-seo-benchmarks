@@ -4,4 +4,6 @@ Core features include [REDACTED] for one-click access to the fastest server, a K
 
 CherryVPN supports up to [REDACTED] simultaneous device connections (or [REDACTED] with the [REDACTED] Plan) and is available on Windows, macOS, iOS, and Android. The user-friendly interface makes it easy to connect and start browsing securely.
 
+Pick server locations from countries all around the world.
+
 A VPN routes your internet traffic through a remote server, masking your IP address and encrypting your data to protect your privacy and allow access to global content.

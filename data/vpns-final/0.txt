@@ -4,4 +4,6 @@ Core features include a global network of [REDACTED] VPN servers across [REDACTE
 
 ApricotVPN [REDACTED]. The service is available on all major platforms, with apps for Windows, Mac, iOS, and Android, as well as browser extensions.
 
+Check your connection status instantly from the main interface.
+
 A VPN establishes an encrypted connection between your device and the internet, routing your traffic through a secure tunnel and replacing your IP address with one from the VPN server.

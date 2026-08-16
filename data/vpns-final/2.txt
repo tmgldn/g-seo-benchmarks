@@ -4,4 +4,6 @@ Core features include [REDACTED] encryption, support for modern protocols like [
 
 GiraffeVPN supports up to [REDACTED] and is available on all major platforms. [REDACTED] is available, and the [REDACTED] includes [REDACTED].
 
+Available on desktop, mobile, and right in your browser.
+
 A VPN creates a secure tunnel using powerful protocols, hides your original IP, and encrypts all internet traffic, allowing you to surf the web freely and securely.

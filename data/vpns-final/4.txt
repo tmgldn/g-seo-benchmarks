@@ -4,4 +4,6 @@ Core features include [REDACTED], [REDACTED], [REDACTED], and support for [REDAC
 
 The service is available on Windows, macOS, Android, iOS, Linux, Chrome, Firefox, Amazon Fire TV Stick, select Smart TVs, and VPN-compatible routers.
 
+Connection requests are handled through our reliable server infrastructure.
+
 A VPN creates a secure tunnel between your device and the internet, masking your IP address and protecting your data from cybercriminals, ISPs, and other snoopers.

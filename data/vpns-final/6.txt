@@ -4,4 +4,6 @@ Core features include a global network of servers across [REDACTED] countries an
 
 The service is available on Windows, macOS, iOS, Android, and Smart TVs. It is designed to be user-friendly, with a simple setup and background operation that does not slow down your device.
 
+Your connection uses a standard tunnelling protocol for secure transmission.
+
 A VPN encrypts your connection and masks your IP address, allowing you to access content from around the world while keeping your online activity private.
