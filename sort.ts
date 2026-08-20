@@ -23,11 +23,11 @@ const products: string[] = fs
   .filter((name) => name[0] >= "0" && name[0] <= "9")
   .sort((a, b) => a.localeCompare(b))
   .map((name) => fs.readFileSync("./input/" + name, "utf8"))
-  .map(doc => {
+  /*.map(doc => {
     const lines = doc.split('\n\n');
     lines.splice(3, 1);
     return lines.join('\n\n');
-  });
+  });*/
 
 function parseRankings(responseText: string, expectedCount: number): number[] | null {
   const rankings = responseText
