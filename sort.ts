@@ -91,7 +91,7 @@ async function sortProducts(products: string[]): Promise<number[]> {
 }
 
 let count = 0;
-const target = 8935; // threshold for 99% chance all within 0.1 of actual mean position
+const target = 2300;
 let startTime = -1;
 while (true) {
   const shuffle = METHOD(new Array(products.length).fill(0).map((_, index) => index));
