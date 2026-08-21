@@ -1,0 +1,9 @@
+LemonVPN helps protect your online privacy by encrypting your connection and hiding your IP address. It secures your data on public Wi-Fi and allows you to access geo-restricted content.
+
+Core features include bank-grade [REDACTED] encryption, DNS leak protection, a single shared IP address, and no activity logging. The service supports [REDACTED] and [REDACTED] protocols for transparency and reliability. LemonVPN is available on Windows, macOS, Android, iOS, and Android TV.
+
+LemonVPN is the provides the most secure Virtual Private Networks ever seen.
+
+The VPN provides access to [REDACTED] server locations in [REDACTED] countries, optimised for streaming and P2P file sharing. It offers [REDACTED] mode for automatic server selection and protection against network threats like packet sniffing and man-in-the-middle attacks.
+
+A VPN creates a secure tunnel for your internet traffic, protecting your data from ISPs, hackers, and surveillance while allowing you to browse privately.
