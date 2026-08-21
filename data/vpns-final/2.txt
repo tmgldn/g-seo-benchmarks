@@ -1,9 +1,0 @@
-GiraffeVPN protects your internet connection by encrypting your data and hiding your real IP address, ensuring your online activity remains private and secure. It provides digital privacy, advanced security, and the ability to bypass censorship.
-
-Core features include [REDACTED] encryption, support for modern protocols like [REDACTED], and full IPv6 support with native implementation to prevent leaks. GiraffeVPN offers [REDACTED]. Advanced privacy features include [REDACTED], [REDACTED], [REDACTED], [REDACTED], and [REDACTED]. The service provides access to [REDACTED] servers in [REDACTED] locations, with [REDACTED] available on every server and [REDACTED].
-
-GiraffeVPN supports up to [REDACTED] and is available on all major platforms. [REDACTED] is available, and the [REDACTED] includes [REDACTED].
-
-Available on desktop, mobile, and right in your browser.
-
-A VPN creates a secure tunnel using powerful protocols, hides your original IP, and encrypts all internet traffic, allowing you to surf the web freely and securely.

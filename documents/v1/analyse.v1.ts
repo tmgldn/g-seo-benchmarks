@@ -1,12 +1,12 @@
 import fs from "node:fs";
 
-const dirents = fs.readdirSync("./data/perms/", { withFileTypes: true });
+const dirents = fs.readdirSync("./data/dataset-development/perms/", { withFileTypes: true });
 
 const results: [string, number, string][] = [];
 
 for (const dirent of dirents) {
   if (dirent.isFile() && dirent.name.endsWith(".txt")) {
-    const filePath = "./data/perms/" + dirent.name;
+    const filePath = "./data/dataset-development/perms/" + dirent.name;
 
     const allResults = fs
       .readFileSync(filePath, "utf8")
