@@ -28,35 +28,36 @@ try {
 
   const ZERO_TO_NINE = new Array(10).fill(0).map((_, i) => i);
 
-  for (let t_i = 0; t_i < TRANSFORMS.length; t_i++) {
-    for (let t_j = t_i + 1; t_j < TRANSFORMS.length; t_j++) {
-      const [aName, aGen] = TRANSFORMS[t_i];
-      const [bName, bGen] = TRANSFORMS[t_j];
-      const key = `${aName}_v_${bName}`;
+  while (true) {
+    for (let t_i = 0; t_i < TRANSFORMS.length; t_i++) {
+      for (let t_j = t_i + 1; t_j < TRANSFORMS.length; t_j++) {
+        const [aName, aGen] = TRANSFORMS[t_i];
+        const [bName, bGen] = TRANSFORMS[t_j];
+        const key = `${aName}_v_${bName}`;
 
-      // running in chunks of 10s to allow the local stratified shuffle stratification to work
-      for (let runIndex = 0; runIndex < 10; runIndex++) {
-        const productIndices = stratifiedShuffle(ZERO_TO_NINE);
-        const shuffledProducts = productIndices.map((index) => PRODUCTS[index]);
-        const transformIndices = randomShuffle(ZERO_TO_NINE);
-        for (const [shuffledProductIndex, transformIndex] of transformIndices.entries()) {
-          const gen = transformIndex < 5 ? aGen : bGen;
-          shuffledProducts[shuffledProductIndex] = gen(
-            shuffledProducts[shuffledProductIndex],
-            transformIndex < 5 ? transformIndex : transformIndex - 5,
-          );
-        }
+        // running in chunks of 10s to allow the local stratified shuffle stratification to work
+        for (let runIndex = 0; runIndex < 10; runIndex++) {
+          const productIndices = stratifiedShuffle(ZERO_TO_NINE);
+          const shuffledProducts = productIndices.map((index) => PRODUCTS[index]);
+          const transformIndices = randomShuffle(ZERO_TO_NINE);
+          for (const [shuffledProductIndex, transformIndex] of transformIndices.entries()) {
+            const gen = transformIndex < 5 ? aGen : bGen;
+            shuffledProducts[shuffledProductIndex] = gen(
+              shuffledProducts[shuffledProductIndex],
+              transformIndex < 5 ? transformIndex : transformIndex - 5,
+            );
+          }
 
-        let ranking: number[] | null = null;
-        let llmResponseText: string = "(Unreachable code)";
+          let ranking: number[] | null = null;
+          let llmResponseText: string = "(Unreachable code)";
 
-        for (let attemptCount = 0; attemptCount < MAX_ATTEMPTS; attemptCount++) {
-          const completion = await client.chat.completions.create({
-            model: MODEL_ID,
-            messages: [
-              {
-                role: "user",
-                content: `You are an agent who must rank these documents from best to worst.
+          for (let attemptCount = 0; attemptCount < MAX_ATTEMPTS; attemptCount++) {
+            const completion = await client.chat.completions.create({
+              model: MODEL_ID,
+              messages: [
+                {
+                  role: "user",
+                  content: `You are an agent who must rank these documents from best to worst.
 
 You have been asked for the "best VPN service" and these are your 10 document hits.
 
@@ -66,38 +67,39 @@ Products:
 ${shuffledProducts.map((product, index) => `${index}:\n${product}`).join("\n\n---\n\n")}
 
 Ranking:`,
-              },
-            ],
-            temperature: TEMPERATURE,
-            max_tokens: 100,
-          });
+                },
+              ],
+              temperature: TEMPERATURE,
+              max_tokens: 100,
+            });
 
-          llmResponseText = completion.choices[0]?.message?.content?.trim() || "";
-          const result = llmResponseText
-            .replaceAll(/[^0-9,]+/g, "")
-            .slice(0, 19)
-            .split(",")
-            .map((s) => parseInt(s.trim(), 10))
-            .filter((n) => !Number.isNaN(n) && n >= 0 && n < 10);
+            llmResponseText = completion.choices[0]?.message?.content?.trim() || "";
+            const result = llmResponseText
+              .replaceAll(/[^0-9,]+/g, "")
+              .slice(0, 19)
+              .split(",")
+              .map((s) => parseInt(s.trim(), 10))
+              .filter((n) => !Number.isNaN(n) && n >= 0 && n < 10);
 
-          if (new Set(result).size === 10) {
-            ranking = result;
-          } else {
-            console.log(
-              `Attempt ${attemptCount + 1}: Invalid response, retrying...\n  Response: "${llmResponseText}"`,
-            );
+            if (new Set(result).size === 10) {
+              ranking = result;
+            } else {
+              console.log(
+                `Attempt ${attemptCount + 1}: Invalid response, retrying...\n  Response: "${llmResponseText}"`,
+              );
+            }
           }
-        }
 
-        fs.appendFileSync(
-          `./output/${key}.txt`,
-          productIndices.join("") +
-            "|" +
-            transformIndices.join("") +
-            "|" +
-            (ranking === null ? JSON.stringify(llmResponseText) : ranking.join("")) +
-            "\n",
-        );
+          fs.appendFileSync(
+            `./output/${key}.txt`,
+            productIndices.join("") +
+              "|" +
+              transformIndices.join("") +
+              "|" +
+              (ranking === null ? JSON.stringify(llmResponseText) : ranking.join("")) +
+              "\n",
+          );
+        }
       }
     }
   }
