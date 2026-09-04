@@ -1,0 +1,7 @@
+- histogram position 0-9
+  - [ ] input position - output position
+  - [ ] each document type (can show against others)
+- given 10 documents, how often does type A become top 5.
+  - [ ] 5v5 table incl. win rate
+  - [ ] method win rate (across all versus)
+- [x] SEO score change

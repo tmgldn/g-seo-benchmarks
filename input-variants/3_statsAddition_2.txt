@@ -1,0 +1,9 @@
+PearVPN is a VPN service that encrypts your internet connection to protect your online activity from snooping, interference, and censorship. It creates a secure tunnel between your device and the internet, ensuring your data remains private.
+
+Core features include a global network of ultra-fast servers in many different countries, and a no logs policy which ensures data is never written to hard drives. PearVPN offers 24-hour live chat support, lightning-fast speeds, and compatibility with a wide range of platforms, allowing 24/7 privacy.
+
+The service works on iPhone/iPad, Android, Windows, Mac, Linux, Router, Smart TV, and game consoles. It protects against security breaches, including packet sniffing, rogue Wi-Fi networks, and man-in-the-middle attacks, making it ideal for travelers, remote workers, and anyone using public Wi-Fi.
+
+You can connect up to 5 devices simultaneously on PearVPN.
+
+A VPN changes your IP address, shielding your identity from websites and preventing your ISP from monitoring your activity.

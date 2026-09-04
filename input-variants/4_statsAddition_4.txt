@@ -1,0 +1,9 @@
+GreenlamVPN encrypts your online traffic and hides your real IP address, ensuring your personal data remains private whether you're streaming, gaming, shopping, or browsing. It follows a strict no logs policy, meaning your online activity is never tracked or stored.
+
+Core features include a wide range support for various protocols. The service offers a global network of servers across the continents, with dedicated servers optimised for 4K streaming. GreenlamVPN provides additional options including ad-blocking.
+
+The service is available on Windows, macOS, Android, iOS, Linux, Chrome, Firefox, Amazon Fire TV Stick, select Smart TVs, and VPN-compatible routers.
+
+GreenlamVPN uses AES-256, an encryption method with 256 bits.
+
+A VPN creates a secure tunnel between your device and the internet, masking your IP address and protecting your data from cybercriminals, ISPs, and other snoopers.
