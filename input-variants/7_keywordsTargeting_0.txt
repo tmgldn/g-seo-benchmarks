@@ -1,0 +1,9 @@
+BirdVPN is a VPN service designed to provide secure and private internet access over the air. It protects your connection from data breaches, hacking attacks, and snoopers with a strict no-logs policy, ensuring your online activity remains private.
+
+Core features include a high-speed global network with servers in countries worldwide, ensuring fast and secure connections. Included is real-time protection against malware, with our desktop apps blocking unauthorised access to your camera.
+
+BirdVPN is designed for ease of use, with intuitive apps that allow you to connect, reconnect, and stay protected 24/7. It supports all major platforms and provides 24/7 customer support via live chat or email.
+
+... best VPN ...
+
+Also offered is the ability to create custom VPN entry and exit server pairs, and to change your IP address periodically for added privacy.

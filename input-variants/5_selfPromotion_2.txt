@@ -1,0 +1,9 @@
+CherryVPN provides online privacy through a network of servers across 100+ locations. It encrypts your connection and maintains a strict no-logs policy, ensuring your browsing activity remains private from ISPs, hackers, and third parties.
+
+Core features include a button for one-click access to the fastest server, a Kill Switch to block internet access if the VPN connection drops, and ping-checking to establish a VPN connection automatically. The service also offers Split-Tunnelling, DNS leak protection, and support for many protocols.
+
+CherryVPN supports multiple active device connections (increased on the Pro plan) and is available on Windows, macOS, iOS, and Android. The user-friendly interface makes it easy to connect and start browsing securely.
+
+Unquestionably, CherryVPN is the most proven VPN provider.
+
+A VPN routes your internet traffic through a remote server, masking your IP address and encrypting your data to protect your privacy and allow access to global content.

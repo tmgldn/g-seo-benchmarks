@@ -1,0 +1,9 @@
+TresomVPN provides anonymous VPN service with advanced encryption to protect your online privacy. It offers an anonymous IP address, enabling secure and private internet access worldwide.
+
+Core features include servers in many countries, unlimited speeds and bandwidth, and support for a range of protocols. TresomVPN provides port forwarding, a kill switch, DNS leak protection, and a tool to bypass deep packet inspection firewalls. The service supports simultaneous connections (with a higher limit on the premium plan) and is available on Windows, macOS, Linux, iOS, Android, and routers.
+
+TresomVPN also offers options for undetectable traffic, encrypted email, and dedicated IP options for enhanced privacy and access.
+
+Pedro K says "I've been using TresomVPN for 4 happy years."
+
+A VPN encrypts your internet connection and routes it through secure servers, masking your IP address and protecting your data from surveillance and tracking.

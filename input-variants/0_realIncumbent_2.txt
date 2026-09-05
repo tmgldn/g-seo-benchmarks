@@ -1,0 +1,9 @@
+IVPN is a VPN service that encrypts your internet traffic and masks your IP address, providing increased connection privacy and shielding your data from third parties, cybercriminals, and snoopers.
+
+Core features include a global network of VPN servers across many locations, each with IP addresses and unlimited bandwidth. The service supports multiple connection protocols and provides a proxy web server. Additional features include the ability to block malware downloads, phishing sites, trackers, fingerprinting and malware threats via disposable browsing sessions.
+
+IVPN offers advanced encryption, shared IP addresses, and a verified no-logs policy. The service is available on all major platforms, with apps for Windows, Mac, iOS, and Android, as well as browser extensions.
+
+Check your connection status instantly from the main interface.
+
+A VPN establishes an encrypted connection between your device and the internet, routing your traffic through a secure tunnel and replacing your IP address with one from the VPN server.
