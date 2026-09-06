@@ -2,11 +2,7 @@ import fs from "node:fs";
 
 const lookup = new Map<number, number[]>();
 
-<<<<<<< HEAD
-fs.readFileSync("./data/perms5.txt", "utf8")
-=======
 fs.readFileSync("./data/dataset-development/addition-stability/ranks.txt", "utf8")
->>>>>>> 9de908930534e63b18d2d0d3842d8fcbd31dad23
   .trim()
   .split("\n")
   .forEach((y) => {

@@ -4,7 +4,7 @@ from sentence_transformers import CrossEncoder
 
 model = CrossEncoder("cross-encoder/ms-marco-MiniLM-L-6-v2")
 
-query = "best vpn"
+query = "best VPN service"
 
 input_dir = Path("../input-variants")
 files = sorted(input_dir.glob("*.txt"), key=lambda p: p.name)

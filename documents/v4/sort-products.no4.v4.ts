@@ -119,11 +119,6 @@ async function runRandomShuffleAnalysis(
       "wc -l ./data/dataset-development/addition-stability/ranks-random-no4.txt",
     )
       .toString()
-<<<<<<< HEAD
-      .trim()
-      .replace(/\s+/g, ' ')
-=======
->>>>>>> 9de908930534e63b18d2d0d3842d8fcbd31dad23
       .split(" ")[0];
     console.log(count + "/" + numShuffles);
 

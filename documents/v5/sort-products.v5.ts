@@ -143,7 +143,3 @@ while (true) {
     process.exit(0);
   }
 }
-<<<<<<< HEAD
-
-=======
->>>>>>> 9de908930534e63b18d2d0d3842d8fcbd31dad23
