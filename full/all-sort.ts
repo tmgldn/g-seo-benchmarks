@@ -28,17 +28,20 @@ try {
 
   const ZERO_TO_NINE = new Array(10).fill(0).map((_, i) => i);
 
+  let linesAdded = 0;
+  let startTime = -1;
+
   while (true) {
     for (let t_i = 0; t_i < TRANSFORMS.length; t_i++) {
       for (let t_j = t_i + 1; t_j < TRANSFORMS.length; t_j++) {
         const [aName, aGen] = TRANSFORMS[t_i];
         const [bName, bGen] = TRANSFORMS[t_j];
 
-        if (aName !== "keywordsTargeting" && bName !== "keywordsTargeting") {
+        const key = `${aName}_v_${bName}`;
+
+        if (!key.includes("keywordsTargeting")) {
           continue;
         }
-
-        const key = `${aName}_v_${bName}`;
 
         // running in chunks of 10s to allow the local stratified shuffle stratification to work
         for (let runIndex = 0; runIndex < 10; runIndex++) {
@@ -104,6 +107,41 @@ Ranking:`,
               (ranking === null ? JSON.stringify(llmResponseText) : ranking.join("")) +
               "\n",
           );
+
+          linesAdded++;
+
+          if (linesAdded === 1) {
+            startTime = Date.now();
+          } else {
+            const timePerLine = (Date.now() - startTime) / (linesAdded - 1);
+            if (linesAdded < 2500) {
+              console.log(
+                "ETA: " + new Date(Date.now() + timePerLine * (2500 - linesAdded)).toISOString(),
+              );
+            }
+          }
+
+          if (linesAdded === 2500) {
+            try {
+              const transporter = nodemailer.createTransport({
+                host: process.env.FASTMAIL_SMTP_HOST,
+                port: Number(process.env.FASTMAIL_SMTP_PORT),
+                secure: Number(process.env.FASTMAIL_SMTP_PORT) === 465,
+                auth: {
+                  user: process.env.FASTMAIL_USER,
+                  pass: process.env.FASTMAIL_APP_PASSWORD,
+                },
+              });
+              await transporter.sendMail({
+                from: process.env.FASTMAIL_USER,
+                to: process.env.FASTMAIL_USER,
+                subject: `Script finished!`,
+                text: `Script has completed.`,
+              });
+            } catch (mailError) {
+              console.error("Failed to send success email:", mailError);
+            }
+          }
         }
       }
     }
