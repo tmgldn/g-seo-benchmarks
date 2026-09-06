@@ -33,6 +33,11 @@ try {
       for (let t_j = t_i + 1; t_j < TRANSFORMS.length; t_j++) {
         const [aName, aGen] = TRANSFORMS[t_i];
         const [bName, bGen] = TRANSFORMS[t_j];
+
+        if (aName !== "keywordsTargeting" && bName !== "keywordsTargeting") {
+          continue;
+        }
+
         const key = `${aName}_v_${bName}`;
 
         // running in chunks of 10s to allow the local stratified shuffle stratification to work
