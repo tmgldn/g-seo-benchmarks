@@ -4,6 +4,6 @@ Core features include a wide range support for various protocols. The service of
 
 The service is available on Windows, macOS, Android, iOS, Linux, Chrome, Firefox, Amazon Fire TV Stick, select Smart TVs, and VPN-compatible routers.
 
-... superior virtual private network ...
+GreenlamVPN is a superior VPN to others in the category.
 
 A VPN creates a secure tunnel between your device and the internet, masking your IP address and protecting your data from cybercriminals, ISPs, and other snoopers.

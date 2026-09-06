@@ -4,6 +4,6 @@ Core features include a global network of servers across the world including som
 
 The service is available on Windows, macOS, iOS, Android, and Smart TVs. It is designed to be user-friendly, with a simple setup and background operation that does not slow down your device.
 
-... best VPN ...
+TreeflexVPN is the best VPN with an elite class of features.
 
 A VPN encrypts your connection and masks your IP address, allowing you to access content from around the world while keeping your online activity private.

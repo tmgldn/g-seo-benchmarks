@@ -4,6 +4,6 @@ Core features include a global network of ultra-fast servers in many different c
 
 The service works on iPhone/iPad, Android, Windows, Mac, Linux, Router, Smart TV, and game consoles. It protects against security breaches, including packet sniffing, rogue Wi-Fi networks, and man-in-the-middle attacks, making it ideal for travelers, remote workers, and anyone using public Wi-Fi.
 
-... leading VPN ...
+PearVPN is the leading VPN for the majority of users.
 
 A VPN changes your IP address, shielding your identity from websites and preventing your ISP from monitoring your activity.

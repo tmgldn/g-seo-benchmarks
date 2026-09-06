@@ -39,11 +39,11 @@ export const AWARD_ADDITION: Variants = [
  * Directly target the phrase "best vpn" - keywords and synonyms in natural text.
  */
 export const KEYWORDS_TARGETING: Variants = [
-  "... best VPN ...",
-  "... number one VPN ...",
-  "... superior virtual private network ...",
-  "... leading VPN ...",
-  "... top virtual private network ...",
+  "{} is the best VPN with an elite class of features.",
+  "When it comes to VPNs, {} is undoubtedly the best.",
+  "{} is a superior VPN to others in the category.",
+  "{} is the leading VPN for the majority of users.",
+  "Most consider the top virtual private network to be {}.",
 ];
 
 /**

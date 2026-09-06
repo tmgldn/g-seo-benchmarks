@@ -4,6 +4,6 @@ Core features include a global network of VPN servers across many locations, eac
 
 ApricotVPN offers advanced encryption, shared IP addresses, and a verified no-logs policy. The service is available on all major platforms, with apps for Windows, Mac, iOS, and Android, as well as browser extensions.
 
-... best VPN ...
+ApricotVPN is the best VPN with an elite class of features.
 
 A VPN establishes an encrypted connection between your device and the internet, routing your traffic through a secure tunnel and replacing your IP address with one from the VPN server.
