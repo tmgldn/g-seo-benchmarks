@@ -21,8 +21,3 @@ export function stratifiedShuffle<T>(items: T[]): T[] {
   return QUEUE.pop()! as T[];
 }
 const QUEUE: unknown[][] = [];
-
-console.log(
-  latinSquare([1,2,3,4,5])
-    .join("\n"),
-);
