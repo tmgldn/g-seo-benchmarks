@@ -114,14 +114,14 @@ Ranking:`,
             startTime = Date.now();
           } else {
             const timePerLine = (Date.now() - startTime) / (linesAdded - 1);
-            if (linesAdded < 2500) {
+            if (linesAdded < 15040) {
               console.log(
-                "ETA: " + new Date(Date.now() + timePerLine * (2500 - linesAdded)).toISOString(),
+                "ETA: " + new Date(Date.now() + timePerLine * (15040 - linesAdded)).toISOString(),
               );
             }
           }
 
-          if (linesAdded === 2500) {
+          if (linesAdded === 15040) {
             try {
               const transporter = nodemailer.createTransport({
                 host: process.env.FASTMAIL_SMTP_HOST,
