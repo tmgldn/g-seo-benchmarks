@@ -75,6 +75,7 @@ for (const [l, r, lWin, rWin] of ls) {
   // these epsilons _should_ ensure percentages add up to 100%
   // i.e. lr 0.0005 => 0, rl 0.0005 => 0.001
   const total = lWin + rWin;
+  console.log(total);
   const significanceThreshold = 1.288 / total ** 0.5;
 
   const a = Math.abs((lWin - Number.EPSILON) / (lWin + rWin) - 0.5);
